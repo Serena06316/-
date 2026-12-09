@@ -1,0 +1,39 @@
+name: 更新内置题库清单
+
+# 每当仓库中 question-banks/ 目录内容有变动时，自动重新生成 manifest.json 并提交。
+# 公共仓库默认启用 Actions；若手动关闭过，请在仓库 Settings → Actions 中重新开启。
+on:
+  push:
+    paths:
+      - 'question-banks/**'
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+jobs:
+  update-manifest:
+    runs-on: ubuntu-latest
+    steps:
+      - name: 检出仓库
+        uses: actions/checkout@v4
+
+      - name: 配置 Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: 生成 question-banks/manifest.json
+        run: python tools/generate_manifest.py
+
+      - name: 提交并推送（如清单有变化）
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add question-banks/manifest.json
+          if git diff --staged --quiet; then
+            echo "清单无变化，无需提交。"
+          else
+            git commit -m "chore: 自动更新内置题库清单 [skip ci]"
+            git push
+          fi
