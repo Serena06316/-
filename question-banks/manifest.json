@@ -1,7 +1,17 @@
 {
   "app": "tiku-public",
-  "generatedAt": 1796820890135,
+  "generatedAt": 1796820917245,
   "folders": [
+    {
+      "name": "人体寄生虫学",
+      "sets": [
+        {
+          "name": "寄生虫选择题（雨课堂）",
+          "file": "question-banks/人体寄生虫学/寄生虫选择题（雨课堂）.json",
+          "count": 220
+        }
+      ]
+    },
     {
       "name": "医学微生物学",
       "sets": [
