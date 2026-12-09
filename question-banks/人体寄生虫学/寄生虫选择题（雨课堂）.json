@@ -1,0 +1,7045 @@
+{
+  "title": "寄生虫选择题（雨课堂）",
+  "questions": [
+    {
+      "id": "jsc-001",
+      "type": "single",
+      "question": "寄生虫生活史中,成虫或有性生殖阶段寄生的宿主称为()",
+      "options": [
+        {
+          "label": "A",
+          "text": "转续宿主"
+        },
+        {
+          "label": "B",
+          "text": "中间宿主"
+        },
+        {
+          "label": "C",
+          "text": "终宿主"
+        },
+        {
+          "label": "D",
+          "text": "保虫宿主"
+        },
+        {
+          "label": "E",
+          "text": "储存宿主"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "终宿主指寄生虫成虫或有性生殖阶段寄生的宿主。中间宿主为幼虫或无性生殖阶段寄生的宿主；保虫宿主（储存宿主）指既可寄生于人、又可寄生于某些脊椎动物，后者在一定条件下可将虫体传播给人的动物；转续宿主为幼虫侵入非正常宿主后不能继续发育、但保持感染力的宿主。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-002",
+      "type": "single",
+      "question": "蛲虫成虫主要寄生于()",
+      "options": [
+        {
+          "label": "A",
+          "text": "胆道"
+        },
+        {
+          "label": "B",
+          "text": "小肠上段"
+        },
+        {
+          "label": "C",
+          "text": "直肠"
+        },
+        {
+          "label": "D",
+          "text": "盲肠、结肠及回盲部"
+        },
+        {
+          "label": "E",
+          "text": "十二指肠"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "蛲虫成虫寄生于盲肠、结肠及回盲部，以头端附着肠黏膜；雌虫受精后向下移行至肛周产卵，故不在直肠、小肠寄生。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-003",
+      "type": "single",
+      "question": "晚期血吸虫病不包括下列哪一型()",
+      "options": [
+        {
+          "label": "A",
+          "text": "腹腔积液型"
+        },
+        {
+          "label": "B",
+          "text": "侏儒型"
+        },
+        {
+          "label": "C",
+          "text": "脑型"
+        },
+        {
+          "label": "D",
+          "text": "巨脾型"
+        },
+        {
+          "label": "E",
+          "text": "结肠增殖型"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "晚期血吸虫病按临床分为巨脾型、腹腔积液型、结肠增殖型和侏儒型四型；脑型血吸虫病属异位血吸虫病，不列入晚期血吸虫病的临床分型。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-004",
+      "type": "single",
+      "question": "脑囊尾蚴病的治疗原则是()",
+      "options": [
+        {
+          "label": "A",
+          "text": "必须立即手术摘除病灶"
+        },
+        {
+          "label": "B",
+          "text": "首选甲硝唑"
+        },
+        {
+          "label": "C",
+          "text": "吡喹酮或阿苯达唑抗虫,并辅以脱水降颅压等对症处理"
+        },
+        {
+          "label": "D",
+          "text": "首选氯喹"
+        },
+        {
+          "label": "E",
+          "text": "单用吡喹酮即可"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "脑囊尾蚴病以药物杀虫为主，常用吡喹酮或阿苯达唑，同时辅以脱水降颅压、抗癫痫等对症处理；颅内压明显增高者应先降颅压再杀虫，不宜立即手术。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-005",
+      "type": "single",
+      "question": "关于绦虫的形态描述正确的是()",
+      "options": [
+        {
+          "label": "A",
+          "text": "虫体不分节"
+        },
+        {
+          "label": "B",
+          "text": "虫体无体腔"
+        },
+        {
+          "label": "C",
+          "text": "虫体呈圆柱形"
+        },
+        {
+          "label": "D",
+          "text": "消化道不完整"
+        },
+        {
+          "label": "E",
+          "text": "雌雄异体"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "绦虫属扁形动物门，虫体背腹扁平、分节、雌雄同体（少数例外），无体腔、无消化道，营养物质经体表吸收。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-006",
+      "type": "single",
+      "question": "马来丝虫的传播媒介是()",
+      "options": [
+        {
+          "label": "A",
+          "text": "按蚊"
+        },
+        {
+          "label": "B",
+          "text": "蝇类"
+        },
+        {
+          "label": "C",
+          "text": "跳蚤"
+        },
+        {
+          "label": "D",
+          "text": "白蛉"
+        },
+        {
+          "label": "E",
+          "text": "虱"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "马来布鲁线虫的主要传播媒介为按蚊（中华按蚊、嗜人按蚊等）；班氏吴策线虫以淡色库蚊、致倦库蚊为主。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-007",
+      "type": "single",
+      "question": "蛔虫最常见的并发症是()",
+      "options": [
+        {
+          "label": "A",
+          "text": "胰腺炎"
+        },
+        {
+          "label": "B",
+          "text": "蛔虫性肠梗阻"
+        },
+        {
+          "label": "C",
+          "text": "蛔虫性哮喘"
+        },
+        {
+          "label": "D",
+          "text": "胆道蛔虫症"
+        },
+        {
+          "label": "E",
+          "text": "阑尾炎"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "蛔虫成虫有钻孔习性，易钻入胆道引起胆道蛔虫症，是蛔虫病最常见的并发症；蛔虫性肠梗阻、阑尾炎等也可发生但相对少见。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-008",
+      "type": "single",
+      "question": "寄生虫病流行的三个基本环节是()",
+      "options": [
+        {
+          "label": "A",
+          "text": "传染源、传播途径、易感人群"
+        },
+        {
+          "label": "B",
+          "text": "病原体、传染源、传播途径"
+        },
+        {
+          "label": "C",
+          "text": "传染源、保虫宿主、易感人群"
+        },
+        {
+          "label": "D",
+          "text": "病原体、媒介、易感人群"
+        },
+        {
+          "label": "E",
+          "text": "传染源、媒介、宿主"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "寄生虫病流行必须同时具备传染源、传播途径和易感人群三个基本环节，三者缺一不可。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-009",
+      "type": "single",
+      "question": "绦虫成虫的形态特点,正确的是()",
+      "options": [
+        {
+          "label": "A",
+          "text": "体表有角质层,无吸盘"
+        },
+        {
+          "label": "B",
+          "text": "全部雌雄异体"
+        },
+        {
+          "label": "C",
+          "text": "虫体不分节"
+        },
+        {
+          "label": "D",
+          "text": "背腹扁平、分节,雌雄同体(少数除外)"
+        },
+        {
+          "label": "E",
+          "text": "有完整消化道"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "绦虫成虫背腹扁平、左右对称，链体由节片组成；雌雄同体（少数例外），无消化道。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-010",
+      "type": "single",
+      "question": "宿主与寄生虫相互作用,结局不包括()",
+      "options": [
+        {
+          "label": "A",
+          "text": "宿主成为带虫者"
+        },
+        {
+          "label": "B",
+          "text": "隐性感染"
+        },
+        {
+          "label": "C",
+          "text": "宿主发病"
+        },
+        {
+          "label": "D",
+          "text": "寄生虫消灭宿主"
+        },
+        {
+          "label": "E",
+          "text": "宿主清除虫体"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "宿主与寄生虫相互作用的结局包括宿主清除虫体、带虫状态、隐性感染和发病，寄生虫一般不能消灭宿主。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-011",
+      "type": "single",
+      "question": "蛔虫病的并发症不包括()",
+      "options": [
+        {
+          "label": "A",
+          "text": "胰腺炎"
+        },
+        {
+          "label": "B",
+          "text": "胆道蛔虫症"
+        },
+        {
+          "label": "C",
+          "text": "肠梗阻"
+        },
+        {
+          "label": "D",
+          "text": "阑尾炎"
+        },
+        {
+          "label": "E",
+          "text": "象皮肿"
+        }
+      ],
+      "answer": [
+        "E"
+      ],
+      "explanation": "象皮肿是丝虫病的典型表现，由淋巴管阻塞、淋巴液淤积及纤维化所致，与蛔虫无关；其余各项均为蛔虫病的并发症。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-012",
+      "type": "single",
+      "question": "粪便检查寄生虫虫卵时,对送检标本的要求是()",
+      "options": [
+        {
+          "label": "A",
+          "text": "须加福尔马林固定"
+        },
+        {
+          "label": "B",
+          "text": "新鲜、避免混入尿液、多次送检"
+        },
+        {
+          "label": "C",
+          "text": "一次阴性即可排除"
+        },
+        {
+          "label": "D",
+          "text": "须空腹时采集"
+        },
+        {
+          "label": "E",
+          "text": "放置24小时后送检"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "粪便查虫卵要求标本新鲜、容器洁净且不混入尿液（尿液可使虫卵或滋养体破坏），必要时多次送检，一次阴性不能排除。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-013",
+      "type": "single",
+      "question": "卫氏并殖吸虫感染人体的方式不包括()",
+      "options": [
+        {
+          "label": "A",
+          "text": "食未熟的淡水鱼"
+        },
+        {
+          "label": "B",
+          "text": "烤吃含童虫的未熟野猪肉"
+        },
+        {
+          "label": "C",
+          "text": "食未熟的蝲蛄"
+        },
+        {
+          "label": "D",
+          "text": "食未熟的溪蟹"
+        },
+        {
+          "label": "E",
+          "text": "饮用含囊蚴的生水"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "卫氏并殖吸虫的感染阶段为囊蚴，人因食入未熟的溪蟹、蝲蛄（或含囊蚴的生水、含童虫的转续宿主肉类）而感染；淡水鱼不是其宿主。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-014",
+      "type": "single",
+      "question": "日本血吸虫的感染阶段是()",
+      "options": [
+        {
+          "label": "A",
+          "text": "胞蚴"
+        },
+        {
+          "label": "B",
+          "text": "虫卵"
+        },
+        {
+          "label": "C",
+          "text": "毛蚴"
+        },
+        {
+          "label": "D",
+          "text": "尾蚴"
+        },
+        {
+          "label": "E",
+          "text": "囊蚴"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "日本血吸虫尾蚴经皮肤钻入人体而感染，感染阶段为尾蚴，且无囊蚴阶段。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-015",
+      "type": "single",
+      "question": "下列属于直接型生活史(土源性蠕虫)特点的是()",
+      "options": [
+        {
+          "label": "A",
+          "text": "不需要中间宿主"
+        },
+        {
+          "label": "B",
+          "text": "需要中间宿主"
+        },
+        {
+          "label": "C",
+          "text": "幼虫在中间宿主体内发育"
+        },
+        {
+          "label": "D",
+          "text": "必须经媒介昆虫叮咬感染"
+        },
+        {
+          "label": "E",
+          "text": "多为生物源性蠕虫"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "土源性蠕虫（蛔虫、鞭虫、钩虫、蛲虫等）生活史简单，不需要中间宿主，虫卵或幼虫在外界发育至感染阶段即直接感染人。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-016",
+      "type": "single",
+      "question": "鞭虫的寄生部位是()",
+      "options": [
+        {
+          "label": "A",
+          "text": "胃"
+        },
+        {
+          "label": "B",
+          "text": "小肠"
+        },
+        {
+          "label": "C",
+          "text": "肝脏"
+        },
+        {
+          "label": "D",
+          "text": "结肠"
+        },
+        {
+          "label": "E",
+          "text": "盲肠和阑尾"
+        }
+      ],
+      "answer": [
+        "E"
+      ],
+      "explanation": "鞭虫成虫前端钻入黏膜寄生于盲肠，亦可见于结肠、直肠和阑尾；不在胃和小肠寄生。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-017",
+      "type": "single",
+      "question": "下列节肢动物中,可作为卫氏并殖吸虫中间宿主的是()",
+      "options": [
+        {
+          "label": "A",
+          "text": "蜱"
+        },
+        {
+          "label": "B",
+          "text": "虱"
+        },
+        {
+          "label": "C",
+          "text": "蚊"
+        },
+        {
+          "label": "D",
+          "text": "溪蟹"
+        },
+        {
+          "label": "E",
+          "text": "蝇"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "卫氏并殖吸虫第一中间宿主为川卷螺，第二中间宿主为溪蟹和蝲蛄（淡水蟹类），故选溪蟹。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-018",
+      "type": "single",
+      "question": "钩虫病最常用的病原学诊断方法是()",
+      "options": [
+        {
+          "label": "A",
+          "text": "粪便直接涂片法"
+        },
+        {
+          "label": "B",
+          "text": "夜间采血查微丝蚴"
+        },
+        {
+          "label": "C",
+          "text": "痰液检查"
+        },
+        {
+          "label": "D",
+          "text": "肛周透明胶纸法"
+        },
+        {
+          "label": "E",
+          "text": "饱和盐水浮聚法查虫卵"
+        }
+      ],
+      "answer": [
+        "E"
+      ],
+      "explanation": "钩虫卵比重小于饱和盐水，饱和盐水浮聚法可使虫卵浮集于液面，检出率明显高于直接涂片法，为钩虫病最常用的病原诊断方法。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-019",
+      "type": "single",
+      "question": "人体猪囊虫病的感染途径和感染阶段为()",
+      "options": [
+        {
+          "label": "A",
+          "text": "经胎盘感染六钩蚴"
+        },
+        {
+          "label": "B",
+          "text": "经皮肤感染六钩蚴"
+        },
+        {
+          "label": "C",
+          "text": "经皮肤感染猪囊尾蚴"
+        },
+        {
+          "label": "D",
+          "text": "经口食入猪囊尾蚴"
+        },
+        {
+          "label": "E",
+          "text": "经口食入猪带绦虫卵"
+        }
+      ],
+      "answer": [
+        "E"
+      ],
+      "explanation": "人食入猪带绦虫卵后，卵在小肠孵出六钩蚴，钻入肠壁经血流至皮下、肌肉、脑、眼等处发育为囊尾蚴，即患囊尾蚴病（猪囊虫病）。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-020",
+      "type": "single",
+      "question": "华支睾吸虫成虫寄生于()",
+      "options": [
+        {
+          "label": "A",
+          "text": "肺"
+        },
+        {
+          "label": "B",
+          "text": "肠系膜静脉"
+        },
+        {
+          "label": "C",
+          "text": "肝内胆管"
+        },
+        {
+          "label": "D",
+          "text": "小肠"
+        },
+        {
+          "label": "E",
+          "text": "门静脉"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "华支睾吸虫成虫寄生于肝内胆管（次级胆管），可引起胆管炎、胆石症，晚期可致肝硬化。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-021",
+      "type": "single",
+      "question": "疟原虫的中间宿主是()",
+      "options": [
+        {
+          "label": "A",
+          "text": "蚤"
+        },
+        {
+          "label": "B",
+          "text": "蜱"
+        },
+        {
+          "label": "C",
+          "text": "白蛉"
+        },
+        {
+          "label": "D",
+          "text": "人"
+        },
+        {
+          "label": "E",
+          "text": "按蚊"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "疟原虫在人体的肝细胞和红细胞内进行无性生殖（裂体增殖），人为中间宿主；在按蚊体内进行配子生殖和孢子增殖，蚊为终宿主。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-022",
+      "type": "single",
+      "question": "治疗各类绦虫病常用首选药物()",
+      "options": [
+        {
+          "label": "A",
+          "text": "甲硝唑"
+        },
+        {
+          "label": "B",
+          "text": "吡喹酮"
+        },
+        {
+          "label": "C",
+          "text": "氯喹"
+        },
+        {
+          "label": "D",
+          "text": "乙胺嗪"
+        },
+        {
+          "label": "E",
+          "text": "氯雷他定"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "吡喹酮是治疗各类绦虫病（猪带、牛带、微小膜壳绦虫等）的首选药物，对成虫驱除效果好。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-023",
+      "type": "single",
+      "question": "蛲虫病的流行特点是()",
+      "options": [
+        {
+          "label": "A",
+          "text": "经水传播为主"
+        },
+        {
+          "label": "B",
+          "text": "季节性明显"
+        },
+        {
+          "label": "C",
+          "text": "仅见于农村"
+        },
+        {
+          "label": "D",
+          "text": "仅见于儿童"
+        },
+        {
+          "label": "E",
+          "text": "家庭内传播常见"
+        }
+      ],
+      "answer": [
+        "E"
+      ],
+      "explanation": "蛲虫卵对外界抵抗力强、感染剂量小，易经手、衣物、玩具等在家庭成员间传播，故家庭内传播常见，并常有自身反复感染。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-024",
+      "type": "single",
+      "question": "下面哪种寄生虫病既具有地方流行性又是食源性寄生虫病()",
+      "options": [
+        {
+          "label": "A",
+          "text": "血吸虫病"
+        },
+        {
+          "label": "B",
+          "text": "旋毛虫病"
+        },
+        {
+          "label": "C",
+          "text": "疟原虫病"
+        },
+        {
+          "label": "D",
+          "text": "丝虫病"
+        },
+        {
+          "label": "E",
+          "text": "阴道毛滴虫病"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "旋毛虫病呈明显地方性（与当地饮食习惯有关），又因食入含幼虫囊包的猪肉等而感染，属食源性寄生虫病。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-025",
+      "type": "single",
+      "question": "有些寄生虫主要在外界营自生生活,但在某种情况下可侵入宿主过寄生生活,这种寄生虫称()",
+      "options": [
+        {
+          "label": "A",
+          "text": "永久性寄生虫"
+        },
+        {
+          "label": "B",
+          "text": "专性寄生虫"
+        },
+        {
+          "label": "C",
+          "text": "偶然寄生虫"
+        },
+        {
+          "label": "D",
+          "text": "兼性寄生虫"
+        },
+        {
+          "label": "E",
+          "text": "机会寄生虫"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "兼性寄生虫指既可在外界营自生生活、又能在一定条件下侵入宿主过寄生生活的种类；专性寄生虫则必须寄生才能完成生活史。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-026",
+      "type": "single",
+      "question": "吸虫生活史的共同特点不包括()",
+      "options": [
+        {
+          "label": "A",
+          "text": "第一中间宿主多为淡水螺"
+        },
+        {
+          "label": "B",
+          "text": "成虫多雌雄同体"
+        },
+        {
+          "label": "C",
+          "text": "需水环境"
+        },
+        {
+          "label": "D",
+          "text": "感染阶段多为囊蚴"
+        },
+        {
+          "label": "E",
+          "text": "均需两个中间宿主"
+        }
+      ],
+      "answer": [
+        "E"
+      ],
+      "explanation": "吸虫生活史的共性为需水环境、第一中间宿主多为淡水螺、成虫多雌雄同体（血吸虫例外）、感染阶段多为囊蚴（血吸虫为尾蚴）；但并非都需两个中间宿主，如姜片虫、血吸虫只需一个。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-027",
+      "type": "single",
+      "question": "棘球蚴囊壁的生发层可产生()",
+      "options": [
+        {
+          "label": "A",
+          "text": "角质层"
+        },
+        {
+          "label": "B",
+          "text": "虫卵"
+        },
+        {
+          "label": "C",
+          "text": "原头蚴、生发囊及子囊"
+        },
+        {
+          "label": "D",
+          "text": "囊液"
+        },
+        {
+          "label": "E",
+          "text": "六钩蚴"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "棘球蚴囊壁分外层角质层和内层生发层，生发层可向内长出原头蚴、生发囊，并可形成子囊。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-028",
+      "type": "single",
+      "question": "细粒棘球绦虫的终宿主是()",
+      "options": [
+        {
+          "label": "A",
+          "text": "犬、狼等犬科动物"
+        },
+        {
+          "label": "B",
+          "text": "鼠"
+        },
+        {
+          "label": "C",
+          "text": "人"
+        },
+        {
+          "label": "D",
+          "text": "蛙"
+        },
+        {
+          "label": "E",
+          "text": "羊、牛"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "细粒棘球绦虫成虫寄生于犬、狼等犬科动物小肠，为其终宿主；羊、牛、人等为中间宿主。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-029",
+      "type": "single",
+      "question": "下列方法中对棘球蚴病有确诊价值的是()",
+      "options": [
+        {
+          "label": "A",
+          "text": "CT准确地检测出各种病理影像"
+        },
+        {
+          "label": "B",
+          "text": "X线和B超"
+        },
+        {
+          "label": "C",
+          "text": "询问病史,了解病人是否来自疫区"
+        },
+        {
+          "label": "D",
+          "text": "手术取出棘球蚴或者检获棘球蚴碎片"
+        },
+        {
+          "label": "E",
+          "text": "血清学检查阳性"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "棘球蚴病确诊依据是手术取出棘球蚴或检获棘球蚴碎片、原头蚴等病原体；影像学和血清学仅作辅助，且严禁穿刺，以免囊液外溢引起过敏性休克和播散。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-030",
+      "type": "single",
+      "question": "在寄生虫病防治过程中,下列哪项不是保护易感者应采取的措施()",
+      "options": [
+        {
+          "label": "A",
+          "text": "改变不良饮食习惯"
+        },
+        {
+          "label": "B",
+          "text": "改善生产条件"
+        },
+        {
+          "label": "C",
+          "text": "消灭蚊蝇传播媒介"
+        },
+        {
+          "label": "D",
+          "text": "加强个人防护"
+        },
+        {
+          "label": "E",
+          "text": "改进生产方式"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "保护易感者的措施包括改变不良饮食习惯、改善生产条件、加强个人防护、改进生产方式等；消灭蚊蝇媒介属于切断传播途径。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-031",
+      "type": "single",
+      "question": "蛲虫病难防治,其主要原因是()",
+      "options": [
+        {
+          "label": "A",
+          "text": "直接经口感染"
+        },
+        {
+          "label": "B",
+          "text": "虫卵抵抗力强"
+        },
+        {
+          "label": "C",
+          "text": "雌虫寿命长"
+        },
+        {
+          "label": "D",
+          "text": "容易自体外反复感染"
+        },
+        {
+          "label": "E",
+          "text": "雌虫产卵量大"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "蛲虫雌虫在肛周产卵，虫卵在肛周孵化后幼虫可经肛门逆行进入肠内，也可经手一口造成自身重复感染，故难以防治。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-032",
+      "type": "single",
+      "question": "以下各项对原虫运动特点描述正确的是()",
+      "options": [
+        {
+          "label": "A",
+          "text": "利什曼原虫的运动方式为伪足运动"
+        },
+        {
+          "label": "B",
+          "text": "阿米巴原虫滋养体的运动方式为鞭毛运动"
+        },
+        {
+          "label": "C",
+          "text": "锥虫的运动方式为伪足运动"
+        },
+        {
+          "label": "D",
+          "text": "结肠小袋纤毛虫的运动方式为鞭毛运动"
+        },
+        {
+          "label": "E",
+          "text": "阴道毛滴虫的运动方式为鞭毛运动"
+        }
+      ],
+      "answer": [
+        "E"
+      ],
+      "explanation": "阴道毛滴虫以鞭毛（4根前鞭毛和1根后鞭毛）及波动膜运动；阿米巴以伪足运动，结肠小袋纤毛虫以纤毛运动，利什曼原虫无鞭毛体无运动能力。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-033",
+      "type": "single",
+      "question": "人兽共患寄生虫病的定义是()",
+      "options": [
+        {
+          "label": "A",
+          "text": "人传给脊椎动物的寄生虫病"
+        },
+        {
+          "label": "B",
+          "text": "脊椎动物与人之间自然传播的寄生虫病"
+        },
+        {
+          "label": "C",
+          "text": "脊椎动物之间自然传播的寄生虫病"
+        },
+        {
+          "label": "D",
+          "text": "脊椎动物传给人的寄生虫病"
+        },
+        {
+          "label": "E",
+          "text": "需要人和脊椎动物参与才能完成生活史的寄生虫病"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "人兽共患寄生虫病指脊椎动物与人之间自然传播的寄生虫病，人和动物均可作为传染源。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-034",
+      "type": "single",
+      "question": "棘球蚴病最常累及的器官是()",
+      "options": [
+        {
+          "label": "A",
+          "text": "骨"
+        },
+        {
+          "label": "B",
+          "text": "肝"
+        },
+        {
+          "label": "C",
+          "text": "肾"
+        },
+        {
+          "label": "D",
+          "text": "肺"
+        },
+        {
+          "label": "E",
+          "text": "脑"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "棘球蚴病最常累及肝（约占70%），其次为肺、腹腔、脑和骨等。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-035",
+      "type": "single",
+      "question": "卫氏并殖吸虫在人体的主要寄生部位是()",
+      "options": [
+        {
+          "label": "A",
+          "text": "小肠"
+        },
+        {
+          "label": "B",
+          "text": "结肠"
+        },
+        {
+          "label": "C",
+          "text": "肺"
+        },
+        {
+          "label": "D",
+          "text": "淋巴系统"
+        },
+        {
+          "label": "E",
+          "text": "肠系膜静脉"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "卫氏并殖吸虫成虫主要寄生于肺，形成肺内囊肿，故又称肺吸虫。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-036",
+      "type": "single",
+      "question": "直肠黏膜活组织检查可用于诊断的寄生虫病()",
+      "options": [
+        {
+          "label": "A",
+          "text": "蛲虫病"
+        },
+        {
+          "label": "B",
+          "text": "肝吸虫病"
+        },
+        {
+          "label": "C",
+          "text": "血吸虫病"
+        },
+        {
+          "label": "D",
+          "text": "姜片虫病"
+        },
+        {
+          "label": "E",
+          "text": "肺吸虫病"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "日本血吸虫虫卵沉积于肠壁黏膜下，直肠黏膜活组织检查可查见虫卵，是确诊血吸虫病的重要方法之一。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-037",
+      "type": "single",
+      "question": "蛲虫病的常见传播方式是()",
+      "options": [
+        {
+          "label": "A",
+          "text": "输血"
+        },
+        {
+          "label": "B",
+          "text": "口-手-口"
+        },
+        {
+          "label": "C",
+          "text": "飞沫传播"
+        },
+        {
+          "label": "D",
+          "text": "蚊虫叮咬"
+        },
+        {
+          "label": "E",
+          "text": "皮肤接触"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "蛲虫感染以肛门—手—口方式为主，虫卵经污染的手、食物、玩具等进入口内。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-038",
+      "type": "single",
+      "question": "溶组织内阿米巴的感染阶段是()",
+      "options": [
+        {
+          "label": "A",
+          "text": "四核包囊"
+        },
+        {
+          "label": "B",
+          "text": "小滋养体"
+        },
+        {
+          "label": "C",
+          "text": "大滋养体"
+        },
+        {
+          "label": "D",
+          "text": "双核包囊"
+        },
+        {
+          "label": "E",
+          "text": "单核包囊"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "溶组织内阿米巴四核包囊为感染阶段，经口进入小肠后囊壁破裂释出滋养体。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-039",
+      "type": "single",
+      "question": "隐孢子虫主要寄生部位是()",
+      "options": [
+        {
+          "label": "A",
+          "text": "肝胆管上皮细胞"
+        },
+        {
+          "label": "B",
+          "text": "巨噬细胞"
+        },
+        {
+          "label": "C",
+          "text": "小肠上皮细胞微绒毛"
+        },
+        {
+          "label": "D",
+          "text": "肺上皮细胞"
+        },
+        {
+          "label": "E",
+          "text": "结肠上皮细胞"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "隐孢子虫寄生于小肠上皮细胞刷状缘（微绒毛内），引起腹泻。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-040",
+      "type": "single",
+      "question": "链状带绦虫与肥胖带绦虫孕节的鉴别要点是()",
+      "options": [
+        {
+          "label": "A",
+          "text": "头节形状"
+        },
+        {
+          "label": "B",
+          "text": "寄生部位"
+        },
+        {
+          "label": "C",
+          "text": "子宫侧支数:前者7~13支,后者15~30支"
+        },
+        {
+          "label": "D",
+          "text": "虫体长度"
+        },
+        {
+          "label": "E",
+          "text": "虫卵形态"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "两虫孕节子宫侧支数是鉴别要点：链状带绦虫每侧7~13支，肥胖带绦虫每侧15~30支。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-041",
+      "type": "single",
+      "question": "寄生虫与宿主长期相互适应,虫体逃避免疫攻击的现象称为()",
+      "options": [
+        {
+          "label": "A",
+          "text": "伴随免疫"
+        },
+        {
+          "label": "B",
+          "text": "免疫抑制"
+        },
+        {
+          "label": "C",
+          "text": "带虫免疫"
+        },
+        {
+          "label": "D",
+          "text": "免疫逃避"
+        },
+        {
+          "label": "E",
+          "text": "超敏反应"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "免疫逃避指寄生虫通过抗原变异、表面抗原伪装、抑制宿主免疫应答等方式逃避宿主免疫攻击的现象。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-042",
+      "type": "single",
+      "question": "用于杀灭肝细胞内休眠子、防止复发的药物是()",
+      "options": [
+        {
+          "label": "A",
+          "text": "奎宁"
+        },
+        {
+          "label": "B",
+          "text": "氯喹"
+        },
+        {
+          "label": "C",
+          "text": "乙胺嘧啶"
+        },
+        {
+          "label": "D",
+          "text": "伯氨喹"
+        },
+        {
+          "label": "E",
+          "text": "青蒿素"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "伯氨喹能杀灭肝细胞内的休眠子（迟发型子孢子），用于间日疟、卵形疟的抗复发治疗和阻断传播。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-043",
+      "type": "single",
+      "question": "黑热病的主要保虫宿主是()",
+      "options": [
+        {
+          "label": "A",
+          "text": "犬"
+        },
+        {
+          "label": "B",
+          "text": "猫"
+        },
+        {
+          "label": "C",
+          "text": "牛"
+        },
+        {
+          "label": "D",
+          "text": "猪"
+        },
+        {
+          "label": "E",
+          "text": "鼠"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "黑热病（内脏利什曼病）在我国的主要保虫宿主为犬，病犬是重要传染源。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-044",
+      "type": "single",
+      "question": "脑型疟主要见于()",
+      "options": [
+        {
+          "label": "A",
+          "text": "卵形疟"
+        },
+        {
+          "label": "B",
+          "text": "三日疟"
+        },
+        {
+          "label": "C",
+          "text": "间日疟"
+        },
+        {
+          "label": "D",
+          "text": "恶性疟"
+        },
+        {
+          "label": "E",
+          "text": "四种疟原虫均常见"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "脑型疟主要由恶性疟原虫引起，表现为高热、昏迷、抽搐等，病情凶险。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-045",
+      "type": "single",
+      "question": "从患者粪便中能查到华支睾吸虫的()",
+      "options": [
+        {
+          "label": "A",
+          "text": "毛蚴"
+        },
+        {
+          "label": "B",
+          "text": "囊蚴"
+        },
+        {
+          "label": "C",
+          "text": "胞蚴"
+        },
+        {
+          "label": "D",
+          "text": "尾蚴"
+        },
+        {
+          "label": "E",
+          "text": "虫卵"
+        }
+      ],
+      "answer": [
+        "E"
+      ],
+      "explanation": "华支睾吸虫虫卵随胆汁进入肠道、随粪便排出，故可从患者粪便中查见虫卵。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-046",
+      "type": "single",
+      "question": "鞭虫病的并发症包括()",
+      "options": [
+        {
+          "label": "A",
+          "text": "肺炎"
+        },
+        {
+          "label": "B",
+          "text": "阑尾炎"
+        },
+        {
+          "label": "C",
+          "text": "脑膜炎"
+        },
+        {
+          "label": "D",
+          "text": "直肠脱垂"
+        },
+        {
+          "label": "E",
+          "text": "胆道感染"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "重度鞭虫感染可因直肠黏膜损伤及里急后重引起直肠脱垂，并因慢性失血而贫血。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-047",
+      "type": "single",
+      "question": "链状带绦虫生活史中对人体危害最严重的阶段是()",
+      "options": [
+        {
+          "label": "A",
+          "text": "原头蚴"
+        },
+        {
+          "label": "B",
+          "text": "孕节"
+        },
+        {
+          "label": "C",
+          "text": "虫卵"
+        },
+        {
+          "label": "D",
+          "text": "四钩蚴"
+        },
+        {
+          "label": "E",
+          "text": "囊尾蚴"
+        }
+      ],
+      "answer": [
+        "E"
+      ],
+      "explanation": "链状带绦虫的囊尾蚴可寄生于脑、眼等要害部位，引起癫痫、失明甚至死亡，对人体危害最严重。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-048",
+      "type": "single",
+      "question": "广州管圆线虫的终宿主是()",
+      "options": [
+        {
+          "label": "A",
+          "text": "鼠类"
+        },
+        {
+          "label": "B",
+          "text": "人类"
+        },
+        {
+          "label": "C",
+          "text": "猫"
+        },
+        {
+          "label": "D",
+          "text": "猪"
+        },
+        {
+          "label": "E",
+          "text": "牛"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "广州管圆线虫成虫寄生于鼠类（褐家鼠等）肺动脉，鼠为终宿主；人为非正常宿主（转续宿主）。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-049",
+      "type": "single",
+      "question": "日本血吸虫的中间宿主是()",
+      "options": [
+        {
+          "label": "A",
+          "text": "川卷螺"
+        },
+        {
+          "label": "B",
+          "text": "淡水蟹"
+        },
+        {
+          "label": "C",
+          "text": "豆螺"
+        },
+        {
+          "label": "D",
+          "text": "钉螺"
+        },
+        {
+          "label": "E",
+          "text": "淡水鱼、虾"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "日本血吸虫的唯一中间宿主为钉螺（湖北钉螺）。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-050",
+      "type": "single",
+      "question": "杜氏利什曼原虫无鞭毛体主要寄生在()",
+      "options": [
+        {
+          "label": "A",
+          "text": "中华白蛉的胃内"
+        },
+        {
+          "label": "B",
+          "text": "人体的中性粒细胞内"
+        },
+        {
+          "label": "C",
+          "text": "人体的巨噬细胞内"
+        },
+        {
+          "label": "D",
+          "text": "人体的白细胞内"
+        },
+        {
+          "label": "E",
+          "text": "人体的红细胞内"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "杜氏利什曼原虫无鞭毛体（利杜体）寄生于人体巨噬细胞内，在中华白蛉体内发育为前鞭毛体。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-051",
+      "type": "single",
+      "question": "阴道毛滴虫的主要传播途径是()",
+      "options": [
+        {
+          "label": "A",
+          "text": "蚊媒传播"
+        },
+        {
+          "label": "B",
+          "text": "呼吸道传播"
+        },
+        {
+          "label": "C",
+          "text": "血液传播"
+        },
+        {
+          "label": "D",
+          "text": "胎盘传播"
+        },
+        {
+          "label": "E",
+          "text": "性接触传播"
+        }
+      ],
+      "answer": [
+        "E"
+      ],
+      "explanation": "阴道毛滴虫主要经性接触直接传播，也可经浴巾、内裤、便器等间接传播。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-052",
+      "type": "single",
+      "question": "下列哪项不属于寄生虫对宿主的损害作用()",
+      "options": [
+        {
+          "label": "A",
+          "text": "免疫损伤(超敏反应)"
+        },
+        {
+          "label": "B",
+          "text": "机械性损伤"
+        },
+        {
+          "label": "C",
+          "text": "掠夺营养"
+        },
+        {
+          "label": "D",
+          "text": "毒性作用"
+        },
+        {
+          "label": "E",
+          "text": "致畸作用"
+        }
+      ],
+      "answer": [
+        "E"
+      ],
+      "explanation": "寄生虫对宿主的损害包括掠夺营养、机械性损伤、毒性作用和免疫损伤（超敏反应），不包括致畸作用。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-053",
+      "type": "single",
+      "question": "寄生虫成虫或有性阶段寄生的宿主称为()",
+      "options": [
+        {
+          "label": "A",
+          "text": "终宿主"
+        },
+        {
+          "label": "B",
+          "text": "转续宿主"
+        },
+        {
+          "label": "C",
+          "text": "第一中间宿主"
+        },
+        {
+          "label": "D",
+          "text": "第二中间宿主"
+        },
+        {
+          "label": "E",
+          "text": "保虫宿主"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "终宿主即寄生虫成虫或有性生殖阶段寄生的宿主。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-054",
+      "type": "single",
+      "question": "布氏姜片吸虫的成虫主要寄生在()",
+      "options": [
+        {
+          "label": "A",
+          "text": "人体小肠内"
+        },
+        {
+          "label": "B",
+          "text": "扁卷螺的肝内"
+        },
+        {
+          "label": "C",
+          "text": "人的肺部"
+        },
+        {
+          "label": "D",
+          "text": "人的肝脏内"
+        },
+        {
+          "label": "E",
+          "text": "水生植物表面"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "布氏姜片吸虫成虫寄生于人体小肠（十二指肠及空肠上段），以吸盘吸附于黏膜。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-055",
+      "type": "single",
+      "question": "溶组织内阿米巴滋养体侵入肠壁组织,主要依靠()",
+      "options": [
+        {
+          "label": "A",
+          "text": "鞭毛的摆动"
+        },
+        {
+          "label": "B",
+          "text": "纤毛的协调摆动"
+        },
+        {
+          "label": "C",
+          "text": "虫体表面抗原引起的免疫损伤"
+        },
+        {
+          "label": "D",
+          "text": "分泌外毒素直接杀伤细胞"
+        },
+        {
+          "label": "E",
+          "text": "伪足运动及穿孔素等酶的溶解作用"
+        }
+      ],
+      "answer": [
+        "E"
+      ],
+      "explanation": "溶组织内阿米巴滋养体借伪足运动侵入肠壁，并分泌穿孔素、半胱氨酸蛋白酶等溶解破坏组织。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-056",
+      "type": "single",
+      "question": "宿主对寄生虫的作用,哪一项是错误的()",
+      "options": [
+        {
+          "label": "A",
+          "text": "限制虫体发育、杀伤虫体"
+        },
+        {
+          "label": "B",
+          "text": "完全没有抵抗能力"
+        },
+        {
+          "label": "C",
+          "text": "可以形成带虫免疫"
+        },
+        {
+          "label": "D",
+          "text": "出现超敏反应造成组织损伤"
+        },
+        {
+          "label": "E",
+          "text": "产生免疫应答"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "宿主对寄生虫并非毫无抵抗力，可产生非特异性与特异性免疫应答，限制虫体发育、杀伤虫体，形成带虫免疫或伴随免疫，也可因超敏反应造成组织损伤。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-057",
+      "type": "single",
+      "question": "旋毛虫的感染阶段是()",
+      "options": [
+        {
+          "label": "A",
+          "text": "成虫"
+        },
+        {
+          "label": "B",
+          "text": "幼虫囊包"
+        },
+        {
+          "label": "C",
+          "text": "感染性幼虫"
+        },
+        {
+          "label": "D",
+          "text": "丝状蚴"
+        },
+        {
+          "label": "E",
+          "text": "感染性虫卵"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "旋毛虫的感染阶段为含幼虫的囊包，人食入含囊包的肉类而感染。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-058",
+      "type": "single",
+      "question": "寄生虫的幼虫或无性生殖阶段所寄生的宿主是()",
+      "options": [
+        {
+          "label": "A",
+          "text": "终宿主"
+        },
+        {
+          "label": "B",
+          "text": "中间宿主"
+        },
+        {
+          "label": "C",
+          "text": "保虫宿主"
+        },
+        {
+          "label": "D",
+          "text": "储蓄宿主"
+        },
+        {
+          "label": "E",
+          "text": "转续宿主"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "中间宿主是寄生虫幼虫或无性生殖阶段寄生的宿主。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-059",
+      "type": "single",
+      "question": "广州管圆线虫病的感染途径是()",
+      "options": [
+        {
+          "label": "A",
+          "text": "蚊虫叮咬"
+        },
+        {
+          "label": "B",
+          "text": "呼吸道吸入"
+        },
+        {
+          "label": "C",
+          "text": "皮肤接触"
+        },
+        {
+          "label": "D",
+          "text": "食入未煮熟的螺类或蔬菜"
+        },
+        {
+          "label": "E",
+          "text": "饮水污染"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "广州管圆线虫第三期幼虫存在于福寿螺、褐云玛瑙螺等螺类及污染的蔬菜中，人因生食或半生食而感染。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-060",
+      "type": "single",
+      "question": "据2014年开始的第三次我国寄生虫病调查的初步结果,哪一类寄生虫病的感染率已大幅下降()",
+      "options": [
+        {
+          "label": "A",
+          "text": "食源性寄生虫病"
+        },
+        {
+          "label": "B",
+          "text": "虫媒传播性寄生虫病"
+        },
+        {
+          "label": "C",
+          "text": "土源性肠道寄生虫病"
+        },
+        {
+          "label": "D",
+          "text": "输入性寄生虫病"
+        },
+        {
+          "label": "E",
+          "text": "组织内寄生虫病"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "第三次全国人体寄生虫病调查显示，蛔虫、鞭虫、钩虫等土源性肠道寄生虫感染率已大幅下降，食源性和输入性寄生虫病相对突出。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-061",
+      "type": "single",
+      "question": "寄生虫病的自然疫源性是指()",
+      "options": [
+        {
+          "label": "A",
+          "text": "病原体必须经昆虫媒介叮咬才能传播"
+        },
+        {
+          "label": "B",
+          "text": "病原体仅在人群中传播流行"
+        },
+        {
+          "label": "C",
+          "text": "仅存在于原始森林中的寄生虫病"
+        },
+        {
+          "label": "D",
+          "text": "病原体在脊椎动物之间自然传播,人进入疫源地后可被感染"
+        },
+        {
+          "label": "E",
+          "text": "只有家畜、家禽参与传播的寄生虫病"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "自然疫源性指某些寄生虫病在野生动物之间自然传播，人进入该疫源地后可被感染，这类疾病称自然疫源性寄生虫病。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-062",
+      "type": "single",
+      "question": "预防日本血吸虫病,下列哪项措施是无效的()",
+      "options": [
+        {
+          "label": "A",
+          "text": "控制传染源"
+        },
+        {
+          "label": "B",
+          "text": "消灭钉螺"
+        },
+        {
+          "label": "C",
+          "text": "做好个人防护"
+        },
+        {
+          "label": "D",
+          "text": "加强粪便管理和水源管理"
+        },
+        {
+          "label": "E",
+          "text": "防止食入被虫卵污染的食物"
+        }
+      ],
+      "answer": [
+        "E"
+      ],
+      "explanation": "日本血吸虫经尾蚴钻入皮肤感染，与食入被虫卵污染的食物无关；其余各项均为有效的预防措施。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-063",
+      "type": "single",
+      "question": "蛔虫成虫致病的主要机制是()",
+      "options": [
+        {
+          "label": "A",
+          "text": "吸血导致贫血"
+        },
+        {
+          "label": "B",
+          "text": "阻塞淋巴管"
+        },
+        {
+          "label": "C",
+          "text": "掠夺营养及钻孔习性引起并发症"
+        },
+        {
+          "label": "D",
+          "text": "分泌外毒素溶解组织"
+        },
+        {
+          "label": "E",
+          "text": "免疫复合物沉积"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "蛔虫成虫致病主要因掠夺宿主营养、影响消化吸收，并借钻孔习性钻入胆道、阑尾等引起并发症；蛔虫不吸血。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-064",
+      "type": "single",
+      "question": "下列属于机会性致病寄生虫的是()",
+      "options": [
+        {
+          "label": "A",
+          "text": "蠕形住肠线虫"
+        },
+        {
+          "label": "B",
+          "text": "毛首鞭形线虫"
+        },
+        {
+          "label": "C",
+          "text": "日本血吸虫"
+        },
+        {
+          "label": "D",
+          "text": "似蚓蛔线虫"
+        },
+        {
+          "label": "E",
+          "text": "刚地弓形虫"
+        }
+      ],
+      "answer": [
+        "E"
+      ],
+      "explanation": "刚地弓形虫是典型的机会性致病寄生虫，在免疫功能低下（如艾滋病、器官移植后）时引起严重病变。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-065",
+      "type": "single",
+      "question": "不能作为传染源的是()",
+      "options": [
+        {
+          "label": "A",
+          "text": "似蚓蛔线虫感染者"
+        },
+        {
+          "label": "B",
+          "text": "丝虫感染者"
+        },
+        {
+          "label": "C",
+          "text": "蠕形住肠线虫感染者"
+        },
+        {
+          "label": "D",
+          "text": "华支睾吸虫感染者"
+        },
+        {
+          "label": "E",
+          "text": "旋毛形线虫感染者"
+        }
+      ],
+      "answer": [
+        "E"
+      ],
+      "explanation": "旋毛虫成虫和幼虫寄生于同一宿主，人不排出虫卵，不能作为传染源；猪、鼠等动物是其主要传染源。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-066",
+      "type": "single",
+      "question": "自然疫源性寄生虫病指()",
+      "options": [
+        {
+          "label": "A",
+          "text": "只在温带流行"
+        },
+        {
+          "label": "B",
+          "text": "只在人群传播"
+        },
+        {
+          "label": "C",
+          "text": "只经过食物传播"
+        },
+        {
+          "label": "D",
+          "text": "野生动物间循环,人进入疫源地可感染"
+        },
+        {
+          "label": "E",
+          "text": "只经过水源传播"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "自然疫源性寄生虫病即在野生动物之间循环、人进入疫源地可被感染的寄生虫病。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-067",
+      "type": "single",
+      "question": "宿主感染寄生虫后最常见的结局是()",
+      "options": [
+        {
+          "label": "A",
+          "text": "虫体异位寄生"
+        },
+        {
+          "label": "B",
+          "text": "带虫状态(隐性感染)"
+        },
+        {
+          "label": "C",
+          "text": "虫体被完全清除"
+        },
+        {
+          "label": "D",
+          "text": "宿主死亡"
+        },
+        {
+          "label": "E",
+          "text": "发生超敏反应性疾病"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "宿主感染寄生虫后最常见的是带虫状态（隐性感染），宿主不显症状但携带虫体并可传播。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-068",
+      "type": "single",
+      "question": "不属于阴道毛滴虫的流行传播因素是()",
+      "options": [
+        {
+          "label": "A",
+          "text": "间接接触传播"
+        },
+        {
+          "label": "B",
+          "text": "直接接触传播"
+        },
+        {
+          "label": "C",
+          "text": "包囊抵抗力强"
+        },
+        {
+          "label": "D",
+          "text": "病人及带虫者"
+        },
+        {
+          "label": "E",
+          "text": "滋养体抵抗力强"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "阴道毛滴虫只有滋养体阶段，无包囊，故“包囊抵抗力强”不是其流行传播因素；其滋养体在外界一定条件下抵抗力较强。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-069",
+      "type": "single",
+      "question": "蠕形住肠线虫成虫产卵部位是()",
+      "options": [
+        {
+          "label": "A",
+          "text": "盲肠腔内"
+        },
+        {
+          "label": "B",
+          "text": "直肠黏膜内"
+        },
+        {
+          "label": "C",
+          "text": "结肠肠腔"
+        },
+        {
+          "label": "D",
+          "text": "小肠黏膜"
+        },
+        {
+          "label": "E",
+          "text": "肛周皮肤"
+        }
+      ],
+      "answer": [
+        "E"
+      ],
+      "explanation": "蛲虫雌虫受精后移行至肛周及会阴部皮肤产卵，故肛门拭子检查虫卵阳性率高。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-070",
+      "type": "single",
+      "question": "男性感染阴道毛滴虫后常表现为()",
+      "options": [
+        {
+          "label": "A",
+          "text": "多无明显症状,或表现为尿道炎、前列腺炎"
+        },
+        {
+          "label": "B",
+          "text": "睾丸鞘膜积液"
+        },
+        {
+          "label": "C",
+          "text": "阴囊象皮肿"
+        },
+        {
+          "label": "D",
+          "text": "典型尿道炎伴大量脓性分泌物"
+        },
+        {
+          "label": "E",
+          "text": "肛周瘙痒"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "男性感染阴道毛滴虫多无明显症状，或表现为尿道炎、前列腺炎、附睾炎。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-071",
+      "type": "single",
+      "question": "下列因素中与华支睾吸虫的感染有关的是()",
+      "options": [
+        {
+          "label": "A",
+          "text": "居民与塘水接触,并喜食淡水蟹类"
+        },
+        {
+          "label": "B",
+          "text": "居民以人粪便养鱼,喜食“鱼生粥”"
+        },
+        {
+          "label": "C",
+          "text": "居民生产生活赤脚下水"
+        },
+        {
+          "label": "D",
+          "text": "居民喜生食菱角、茭白等水生植物"
+        },
+        {
+          "label": "E",
+          "text": "居民以人粪便养鱼,并生食福寿螺的习惯"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "华支睾吸虫的流行与用人类粪便养鱼、居民喜食“鱼生粥”、生鱼片等饮食习惯密切相关。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-072",
+      "type": "single",
+      "question": "蚤传播的主要疾病是()",
+      "options": [
+        {
+          "label": "A",
+          "text": "流行性斑疹伤寒"
+        },
+        {
+          "label": "B",
+          "text": "疟疾"
+        },
+        {
+          "label": "C",
+          "text": "黑热病"
+        },
+        {
+          "label": "D",
+          "text": "鼠疫"
+        },
+        {
+          "label": "E",
+          "text": "恙虫病"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "蚤主要传播鼠疫和地方性斑疹伤寒；疟疾、丝虫病由蚊传播，黑热病由白蛉传播，恙虫病由恙螨传播。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-073",
+      "type": "single",
+      "question": "疟疾典型发作与下列哪一过程直接相关()",
+      "options": [
+        {
+          "label": "A",
+          "text": "配子体形成"
+        },
+        {
+          "label": "B",
+          "text": "红细胞内期裂殖体成熟、红细胞破裂释放裂殖子"
+        },
+        {
+          "label": "C",
+          "text": "子孢子侵入肝细胞"
+        },
+        {
+          "label": "D",
+          "text": "卵囊释放子孢子"
+        },
+        {
+          "label": "E",
+          "text": "动合子穿过蚊胃壁"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "疟疾典型发作与红细胞内期裂殖体成熟、红细胞破裂释放裂殖子及其代谢产物有关，引起寒战、高热、出汗的周期性发作。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-074",
+      "type": "single",
+      "question": "蓝氏贾第鞭毛虫的生活史与溶组织内阿米巴明显不同的是()",
+      "options": [
+        {
+          "label": "A",
+          "text": "致病阶段为滋养体"
+        },
+        {
+          "label": "B",
+          "text": "滋养体寄生部位主要在人体的十二指肠或空肠"
+        },
+        {
+          "label": "C",
+          "text": "排离人体的阶段有滋养体和包囊"
+        },
+        {
+          "label": "D",
+          "text": "感染阶段为四核包囊"
+        },
+        {
+          "label": "E",
+          "text": "生活史中有滋养体和包囊阶段"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "贾第虫滋养体寄生于十二指肠、空肠上部，而溶组织内阿米巴滋养体寄生于结肠，这是两者生活史的主要不同点；两者均有滋养体和包囊阶段、均以四核包囊感染、均以滋养体致病。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-075",
+      "type": "single",
+      "question": "间日疟复发的机制主要是()",
+      "options": [
+        {
+          "label": "A",
+          "text": "再次感染疟原虫"
+        },
+        {
+          "label": "B",
+          "text": "残存红内期疟原虫重新繁殖"
+        },
+        {
+          "label": "C",
+          "text": "迟发型子孢子被激活"
+        },
+        {
+          "label": "D",
+          "text": "疟原虫发生抗原变异"
+        },
+        {
+          "label": "E",
+          "text": "机体免疫力下降"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "间日疟复发由肝细胞内迟发型子孢子（休眠子）复苏、发育并进入血流引起，与再次感染无关。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-076",
+      "type": "single",
+      "question": "华支睾吸虫的主要保虫宿主为()",
+      "options": [
+        {
+          "label": "A",
+          "text": "猫、狗"
+        },
+        {
+          "label": "B",
+          "text": "淡水鱼及淡水虾"
+        },
+        {
+          "label": "C",
+          "text": "家禽"
+        },
+        {
+          "label": "D",
+          "text": "纹沼螺"
+        },
+        {
+          "label": "E",
+          "text": "牛、羊"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "华支睾吸虫的主要保虫宿主为猫、狗等食鱼哺乳动物；淡水鱼虾是第二中间宿主，纹沼螺等为第一中间宿主。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-077",
+      "type": "single",
+      "question": "旋毛虫病的确诊依据是()",
+      "options": [
+        {
+          "label": "A",
+          "text": "脑脊液检查"
+        },
+        {
+          "label": "B",
+          "text": "肌肉活检查幼虫囊包"
+        },
+        {
+          "label": "C",
+          "text": "粪便查虫卵"
+        },
+        {
+          "label": "D",
+          "text": "血常规"
+        },
+        {
+          "label": "E",
+          "text": "免疫学检测"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "旋毛虫病确诊依靠肌肉活检发现幼虫囊包，免疫学检查仅作辅助。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-078",
+      "type": "single",
+      "question": "曼氏迭宫绦虫裂头蚴病的感染方式不包括()",
+      "options": [
+        {
+          "label": "A",
+          "text": "食入含裂头蚴的蛙肉、蛇肉"
+        },
+        {
+          "label": "B",
+          "text": "饮含剑水蚤的生水"
+        },
+        {
+          "label": "C",
+          "text": "食入含原尾蚴的剑水蚤"
+        },
+        {
+          "label": "D",
+          "text": "蚊虫叮咬"
+        },
+        {
+          "label": "E",
+          "text": "用生蛙肉敷贴伤口或眼部"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "曼氏迭宫绦虫裂头蚴病可经食入含裂头蚴的蛙、蛇肉，食入含原尾蚴的剑水蚤或生水，或用生蛙肉敷贴伤口、眼部而感染；不经蚊虫叮咬传播。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-079",
+      "type": "single",
+      "question": "下列医学节肢动物中,属于完全变态发育的是()",
+      "options": [
+        {
+          "label": "A",
+          "text": "虱"
+        },
+        {
+          "label": "B",
+          "text": "蚊"
+        },
+        {
+          "label": "C",
+          "text": "蜱"
+        },
+        {
+          "label": "D",
+          "text": "臭虫"
+        },
+        {
+          "label": "E",
+          "text": "螨"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "蚊的发育经卵、幼虫、蛹、成虫四个阶段，属完全变态；虱、臭虫、蜱、螨属不完全变态。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-080",
+      "type": "single",
+      "question": "医学原虫的基本结构不包括()",
+      "options": [
+        {
+          "label": "A",
+          "text": "细胞壁"
+        },
+        {
+          "label": "B",
+          "text": "细胞核"
+        },
+        {
+          "label": "C",
+          "text": "细胞膜"
+        },
+        {
+          "label": "D",
+          "text": "细胞质"
+        },
+        {
+          "label": "E",
+          "text": "运动细胞器"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "医学原虫为单细胞真核生物，由细胞膜、细胞质和细胞核构成，无细胞壁。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-081",
+      "type": "single",
+      "question": "日本血吸虫成虫的主要寄生部位是()",
+      "options": [
+        {
+          "label": "A",
+          "text": "肺静脉"
+        },
+        {
+          "label": "B",
+          "text": "肝内胆管"
+        },
+        {
+          "label": "C",
+          "text": "门静脉—肠系膜下静脉"
+        },
+        {
+          "label": "D",
+          "text": "肠系膜上动脉"
+        },
+        {
+          "label": "E",
+          "text": "淋巴管"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "日本血吸虫成虫寄生于门静脉—肠系膜下静脉系统，雌雄合抱。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-082",
+      "type": "single",
+      "question": "影响寄生虫病流行的主要因素不包括()",
+      "options": [
+        {
+          "label": "A",
+          "text": "光照、雨量"
+        },
+        {
+          "label": "B",
+          "text": "社会制度、经济水平"
+        },
+        {
+          "label": "C",
+          "text": "地理环境"
+        },
+        {
+          "label": "D",
+          "text": "植被种类"
+        },
+        {
+          "label": "E",
+          "text": "温度、湿度"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "影响寄生虫病流行的因素包括自然因素（温度、湿度、雨量、光照、地理环境等）和社会因素（社会制度、经济水平、卫生状况等），植被种类不是教材所列的主要因素。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-083",
+      "type": "single",
+      "question": "寄生虫对寄生生活最主要适应性的表现是()",
+      "options": [
+        {
+          "label": "A",
+          "text": "有多个中间宿主"
+        },
+        {
+          "label": "B",
+          "text": "对中间宿主适应性的加强"
+        },
+        {
+          "label": "C",
+          "text": "对气候的适应"
+        },
+        {
+          "label": "D",
+          "text": "生殖能力增强"
+        },
+        {
+          "label": "E",
+          "text": "对运动器官的改变"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "寄生虫对寄生生活最主要的适应性表现为生殖能力增强（产卵量大、繁殖方式多样），以弥补生活史中的大量损失。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-084",
+      "type": "single",
+      "question": "阿米巴肝脓肿最好发的部位是()",
+      "options": [
+        {
+          "label": "A",
+          "text": "肝左叶"
+        },
+        {
+          "label": "B",
+          "text": "胆囊床"
+        },
+        {
+          "label": "C",
+          "text": "肝右叶"
+        },
+        {
+          "label": "D",
+          "text": "肝尾叶"
+        },
+        {
+          "label": "E",
+          "text": "肝门区"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "阿米巴肝脓肿多位于肝右叶，因右叶体积大、血供丰富，滋养体经门静脉易在此滞留。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-085",
+      "type": "single",
+      "question": "钩虫的丝状蚴侵入皮肤后可引起()",
+      "options": [
+        {
+          "label": "A",
+          "text": "钩蚴性皮炎"
+        },
+        {
+          "label": "B",
+          "text": "荨麻疹"
+        },
+        {
+          "label": "C",
+          "text": "溃疡"
+        },
+        {
+          "label": "D",
+          "text": "脓疱疮"
+        },
+        {
+          "label": "E",
+          "text": "蜂窝织炎"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "钩虫丝状蚴钻入皮肤处引起钩蚴性皮炎（俗称“粪毒”“着地痒”），表现为局部瘙痒、红斑和小丘疹。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-086",
+      "type": "single",
+      "question": "杜氏利什曼原虫的传播媒介是()",
+      "options": [
+        {
+          "label": "A",
+          "text": "库蚊"
+        },
+        {
+          "label": "B",
+          "text": "伊蚊"
+        },
+        {
+          "label": "C",
+          "text": "按蚊"
+        },
+        {
+          "label": "D",
+          "text": "白蛉"
+        },
+        {
+          "label": "E",
+          "text": "虱"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "杜氏利什曼原虫的传播媒介为白蛉（中华白蛉等雌蛉）。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-087",
+      "type": "single",
+      "question": "阴道毛滴虫的生活史中有()",
+      "options": [
+        {
+          "label": "A",
+          "text": "滋养体"
+        },
+        {
+          "label": "B",
+          "text": "虫卵"
+        },
+        {
+          "label": "C",
+          "text": "包囊"
+        },
+        {
+          "label": "D",
+          "text": "子孢子"
+        },
+        {
+          "label": "E",
+          "text": "包囊和滋养体"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "阴道毛滴虫生活史仅有滋养体阶段，无包囊期，以二分裂法繁殖。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-088",
+      "type": "single",
+      "question": "寄生虫对宿主的损害不包括()",
+      "options": [
+        {
+          "label": "A",
+          "text": "掠夺营养"
+        },
+        {
+          "label": "B",
+          "text": "机械性损伤"
+        },
+        {
+          "label": "C",
+          "text": "宿主代偿增生"
+        },
+        {
+          "label": "D",
+          "text": "超敏反应"
+        },
+        {
+          "label": "E",
+          "text": "毒性作用"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "寄生虫对宿主的损害有掠夺营养、机械性损伤、毒性作用和免疫损伤；宿主代偿增生属宿主反应，不属于损害。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-089",
+      "type": "single",
+      "question": "丝虫病的诊断常用方法是()",
+      "options": [
+        {
+          "label": "A",
+          "text": "夜间采血查微丝蚴"
+        },
+        {
+          "label": "B",
+          "text": "粪便检查"
+        },
+        {
+          "label": "C",
+          "text": "尿液检查"
+        },
+        {
+          "label": "D",
+          "text": "皮肤活检"
+        },
+        {
+          "label": "E",
+          "text": "痰液检查"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "丝虫病诊断常用夜间采血查微丝蚴，因微丝蚴具有夜现周期性。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-090",
+      "type": "single",
+      "question": "华支睾吸虫的第二中间宿主是()",
+      "options": [
+        {
+          "label": "A",
+          "text": "淡水螺"
+        },
+        {
+          "label": "B",
+          "text": "猪"
+        },
+        {
+          "label": "C",
+          "text": "淡水蟹"
+        },
+        {
+          "label": "D",
+          "text": "淡水鱼、淡水虾"
+        },
+        {
+          "label": "E",
+          "text": "荸荠"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "华支睾吸虫第一中间宿主为豆螺（纹沼螺等），第二中间宿主为淡水鱼、淡水虾。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-091",
+      "type": "single",
+      "question": "蛲虫病的治疗药物首选()",
+      "options": [
+        {
+          "label": "A",
+          "text": "青霉素"
+        },
+        {
+          "label": "B",
+          "text": "氯喹"
+        },
+        {
+          "label": "C",
+          "text": "甲硝唑"
+        },
+        {
+          "label": "D",
+          "text": "吡喹酮"
+        },
+        {
+          "label": "E",
+          "text": "阿苯达唑"
+        }
+      ],
+      "answer": [
+        "E"
+      ],
+      "explanation": "蛲虫病治疗首选阿苯达唑（或甲苯咪唑），并需全家同时服药、重复治疗以防再感染。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-092",
+      "type": "single",
+      "question": "广州管圆线虫病的主要临床表现是()",
+      "options": [
+        {
+          "label": "A",
+          "text": "肝硬化"
+        },
+        {
+          "label": "B",
+          "text": "象皮肿"
+        },
+        {
+          "label": "C",
+          "text": "嗜酸性粒细胞增多性脑膜炎"
+        },
+        {
+          "label": "D",
+          "text": "缺铁性贫血"
+        },
+        {
+          "label": "E",
+          "text": "肠梗阻"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "广州管圆线虫病主要表现为嗜酸性粒细胞增多性脑膜脑炎，伴头痛、颈强直等。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-093",
+      "type": "single",
+      "question": "肥胖带绦虫区别于链状带绦虫的特征是()",
+      "options": [
+        {
+          "label": "A",
+          "text": "成虫寄生于结肠"
+        },
+        {
+          "label": "B",
+          "text": "人仅能作为终宿主,不发生囊尾蚴病"
+        },
+        {
+          "label": "C",
+          "text": "头节具有顶突和小钩"
+        },
+        {
+          "label": "D",
+          "text": "孕节子宫分支每侧 7~13 支,分支不整齐"
+        },
+        {
+          "label": "E",
+          "text": "人可作为中间宿主"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "肥胖带绦虫（牛带绦虫）人仅作为终宿主，不患囊尾蚴病；链状带绦虫人可兼作中间宿主。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-094",
+      "type": "single",
+      "question": "牛带绦虫头节特征是()",
+      "options": [
+        {
+          "label": "A",
+          "text": "只有小钩"
+        },
+        {
+          "label": "B",
+          "text": "无顶突、无小钩,仅 4 个吸盘"
+        },
+        {
+          "label": "C",
+          "text": "有顶突、小钩"
+        },
+        {
+          "label": "D",
+          "text": "有棘刺"
+        },
+        {
+          "label": "E",
+          "text": "有口囊"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "牛带绦虫头节无顶突、无小钩，仅有4个吸盘；猪带绦虫头节有顶突和小钩。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-095",
+      "type": "single",
+      "question": "马来丝虫的主要寄生部位是()",
+      "options": [
+        {
+          "label": "A",
+          "text": "皮下组织"
+        },
+        {
+          "label": "B",
+          "text": "肌肉"
+        },
+        {
+          "label": "C",
+          "text": "血液"
+        },
+        {
+          "label": "D",
+          "text": "深部淋巴系统"
+        },
+        {
+          "label": "E",
+          "text": "浅部淋巴系统"
+        }
+      ],
+      "answer": [
+        "E"
+      ],
+      "explanation": "马来布鲁线虫主要寄生于四肢浅部淋巴系统；班氏吴策线虫多寄生于腹腔、精索、下肢等深部淋巴系统。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-096",
+      "type": "single",
+      "question": "牛带绦虫病患者主诉的最常见的临床症状是()",
+      "options": [
+        {
+          "label": "A",
+          "text": "粪便中有节片排出"
+        },
+        {
+          "label": "B",
+          "text": "孕节片可主动从肛周逸出,产生肛周皮肤瘙痒症"
+        },
+        {
+          "label": "C",
+          "text": "消化道功能紊乱症状"
+        },
+        {
+          "label": "D",
+          "text": "皮下肌肉有结节形成"
+        },
+        {
+          "label": "E",
+          "text": "呼吸道炎性症状"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "牛带绦虫孕节活动力强，常自动从肛门逸出，引起肛周瘙痒，是患者最常见的就诊主诉。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-097",
+      "type": "single",
+      "question": "疟原虫进入蚊体内能继续发育的时期是()",
+      "options": [
+        {
+          "label": "A",
+          "text": "子孢子"
+        },
+        {
+          "label": "B",
+          "text": "雌、雄配子体"
+        },
+        {
+          "label": "C",
+          "text": "晚期滋养体"
+        },
+        {
+          "label": "D",
+          "text": "裂殖体"
+        },
+        {
+          "label": "E",
+          "text": "环状体"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "疟原虫只有雌、雄配子体进入蚊体内才能继续发育，经配子生殖形成合子，进而发育为动合子、卵囊和子孢子。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-098",
+      "type": "single",
+      "question": "检查溶组织内阿米巴包囊最常用的方法是()",
+      "options": [
+        {
+          "label": "A",
+          "text": "乙状结肠镜活组织检查"
+        },
+        {
+          "label": "B",
+          "text": "十二指肠引流法"
+        },
+        {
+          "label": "C",
+          "text": "碘液染色法"
+        },
+        {
+          "label": "D",
+          "text": "生理盐水涂片法"
+        },
+        {
+          "label": "E",
+          "text": "粪便水洗沉淀法"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "碘液染色使包囊呈黄棕色，核与拟染色体清晰，是检查溶组织内阿米巴包囊最常用的方法；生理盐水涂片主要用于查滋养体。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-099",
+      "type": "single",
+      "question": "人体感染疟原虫后机体的免疫类型是()",
+      "options": [
+        {
+          "label": "A",
+          "text": "终生免疫"
+        },
+        {
+          "label": "B",
+          "text": "伴随免疫"
+        },
+        {
+          "label": "C",
+          "text": "带虫免疫"
+        },
+        {
+          "label": "D",
+          "text": "消除免疫"
+        },
+        {
+          "label": "E",
+          "text": "缺乏有效免疫"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "人体感染疟原虫后产生带虫免疫，即血中存有少量虫体时对再感染有一定抵抗力，虫体清除后免疫力随之消失。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-100",
+      "type": "single",
+      "question": "生物源性蠕虫最重要的生活史特点在于()",
+      "options": [
+        {
+          "label": "A",
+          "text": "生活史中必须有保虫宿主"
+        },
+        {
+          "label": "B",
+          "text": "生活史中必须有中间宿主"
+        },
+        {
+          "label": "C",
+          "text": "必须经口感染"
+        },
+        {
+          "label": "D",
+          "text": "必须在外界发育"
+        },
+        {
+          "label": "E",
+          "text": "生活史中无中间宿主"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "生物源性蠕虫生活史复杂，必须有中间宿主参与才能完成，如吸虫、绦虫、丝虫等；土源性蠕虫则不需要中间宿主。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-101",
+      "type": "single",
+      "question": "鞭虫病的典型症状是()",
+      "options": [
+        {
+          "label": "A",
+          "text": "剧烈腹痛"
+        },
+        {
+          "label": "B",
+          "text": "肛周瘙痒"
+        },
+        {
+          "label": "C",
+          "text": "头痛"
+        },
+        {
+          "label": "D",
+          "text": "咳嗽"
+        },
+        {
+          "label": "E",
+          "text": "腹泻带血"
+        }
+      ],
+      "answer": [
+        "E"
+      ],
+      "explanation": "鞭虫重度感染可致腹痛、腹泻，粪便可带血或呈痢疾样，并有里急后重。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-102",
+      "type": "single",
+      "question": "蛲虫的生活史特点是()",
+      "options": [
+        {
+          "label": "A",
+          "text": "经皮肤感染"
+        },
+        {
+          "label": "B",
+          "text": "经呼吸道感染"
+        },
+        {
+          "label": "C",
+          "text": "无需中间宿主"
+        },
+        {
+          "label": "D",
+          "text": "需两个中间宿主"
+        },
+        {
+          "label": "E",
+          "text": "经蚊媒传播"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "蛲虫生活史简单，不需要中间宿主，虫卵在外界发育为感染性虫卵即感染人。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-103",
+      "type": "single",
+      "question": "粪类圆线虫的感染方式主要是()",
+      "options": [
+        {
+          "label": "A",
+          "text": "胎盘传播"
+        },
+        {
+          "label": "B",
+          "text": "蚊虫叮咬"
+        },
+        {
+          "label": "C",
+          "text": "丝状蚴经皮肤钻入或自身感染"
+        },
+        {
+          "label": "D",
+          "text": "输血"
+        },
+        {
+          "label": "E",
+          "text": "食入感染期虫卵"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "粪类圆线虫丝状蚴经皮肤钻入感染，也可在肠道内自身感染（幼虫在肛周孵化后再钻入）。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-104",
+      "type": "single",
+      "question": "蛔虫幼虫移行至肺时可引起()",
+      "options": [
+        {
+          "label": "A",
+          "text": "肺脓肿"
+        },
+        {
+          "label": "B",
+          "text": "胸膜炎"
+        },
+        {
+          "label": "C",
+          "text": "过敏性肺炎(Loeffler综合征)"
+        },
+        {
+          "label": "D",
+          "text": "肺内囊肿"
+        },
+        {
+          "label": "E",
+          "text": "支气管扩张"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "蛔虫幼虫移行至肺引起过敏性肺炎（Loeffler综合征），表现为咳嗽、哮喘及血中嗜酸性粒细胞增多。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-105",
+      "type": "single",
+      "question": "日本血吸虫病的主要病理基础是()",
+      "options": [
+        {
+          "label": "A",
+          "text": "尾蚴性皮炎"
+        },
+        {
+          "label": "B",
+          "text": "免疫复合物沉积"
+        },
+        {
+          "label": "C",
+          "text": "童虫所致血管炎"
+        },
+        {
+          "label": "D",
+          "text": "成虫所致静脉内膜炎"
+        },
+        {
+          "label": "E",
+          "text": "虫卵肉芽肿及纤维化"
+        }
+      ],
+      "answer": [
+        "E"
+      ],
+      "explanation": "日本血吸虫虫卵沉着于组织，其可溶性虫卵抗原（SEA）引起虫卵肉芽肿及纤维化，是血吸虫病的主要病理基础。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-106",
+      "type": "single",
+      "question": "带绦虫病患者驱虫治疗后判断治愈的依据是()",
+      "options": [
+        {
+          "label": "A",
+          "text": "症状完全消失"
+        },
+        {
+          "label": "B",
+          "text": "腹围缩小"
+        },
+        {
+          "label": "C",
+          "text": "粪便中查不到虫卵"
+        },
+        {
+          "label": "D",
+          "text": "嗜酸性粒细胞计数下降"
+        },
+        {
+          "label": "E",
+          "text": "治疗后3~4个月内粪便中未再查见孕节或虫卵"
+        }
+      ],
+      "answer": [
+        "E"
+      ],
+      "explanation": "带绦虫驱虫治疗后随访3~4个月，粪便中不再查见孕节和虫卵，方可判断治愈。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-107",
+      "type": "single",
+      "question": "疟疾的传播媒介是()",
+      "options": [
+        {
+          "label": "A",
+          "text": "雄库蚊"
+        },
+        {
+          "label": "B",
+          "text": "雄伊蚊"
+        },
+        {
+          "label": "C",
+          "text": "雄按蚊"
+        },
+        {
+          "label": "D",
+          "text": "雌按蚊"
+        },
+        {
+          "label": "E",
+          "text": "雌伊蚊"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "疟疾由雌性按蚊传播，雄蚊不吸血。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-108",
+      "type": "single",
+      "question": "旋毛虫的主要保虫宿主是()",
+      "options": [
+        {
+          "label": "A",
+          "text": "牛、羊"
+        },
+        {
+          "label": "B",
+          "text": "禽类"
+        },
+        {
+          "label": "C",
+          "text": "鱼类"
+        },
+        {
+          "label": "D",
+          "text": "犬、猫"
+        },
+        {
+          "label": "E",
+          "text": "猪、鼠等哺乳动物"
+        }
+      ],
+      "answer": [
+        "E"
+      ],
+      "explanation": "旋毛虫的主要保虫宿主为猪、鼠等哺乳动物，猪是人间流行最重要的传染源。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-109",
+      "type": "single",
+      "question": "下列属于体外寄生虫的是()",
+      "options": [
+        {
+          "label": "A",
+          "text": "蜱虫"
+        },
+        {
+          "label": "B",
+          "text": "阿米巴原虫"
+        },
+        {
+          "label": "C",
+          "text": "蛔虫"
+        },
+        {
+          "label": "D",
+          "text": "囊尾蚴"
+        },
+        {
+          "label": "E",
+          "text": "血吸虫"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "蜱为体表寄生的节肢动物，属体外寄生虫；阿米巴、蛔虫、血吸虫及囊尾蚴均寄生于体内。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-110",
+      "type": "single",
+      "question": "蛔虫受精卵的形态特征是()",
+      "options": [
+        {
+          "label": "A",
+          "text": "胚膜具放射状条纹"
+        },
+        {
+          "label": "B",
+          "text": "桶形、两端有透明栓"
+        },
+        {
+          "label": "C",
+          "text": "芝麻形、有卵盖"
+        },
+        {
+          "label": "D",
+          "text": "圆形、卵壳薄"
+        },
+        {
+          "label": "E",
+          "text": "宽椭圆形、卵壳厚、表面有凹凸不平的蛋白质膜"
+        }
+      ],
+      "answer": [
+        "E"
+      ],
+      "explanation": "受精蛔虫卵呈宽椭圆形，卵壳厚，表面有凹凸不平的蛋白质膜，内含一个卵细胞。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-111",
+      "type": "single",
+      "question": "阴道毛滴虫致病的主要机制是()",
+      "options": [
+        {
+          "label": "A",
+          "text": "消耗糖原、抑制乳酸杆菌,使阴道pH升高"
+        },
+        {
+          "label": "B",
+          "text": "引起全身超敏反应"
+        },
+        {
+          "label": "C",
+          "text": "侵入阴道上皮细胞内大量增殖"
+        },
+        {
+          "label": "D",
+          "text": "分泌外毒素溶解组织"
+        },
+        {
+          "label": "E",
+          "text": "机械性阻塞阴道"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "阴道毛滴虫消耗阴道上皮的糖原，抑制乳酸杆菌生长，使阴道pH由酸性升高，利于其繁殖并引起炎症。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-112",
+      "type": "single",
+      "question": "华支睾吸虫虫卵的形态特征是()",
+      "options": [
+        {
+          "label": "A",
+          "text": "宽椭圆形、卵壳厚、表面凹凸"
+        },
+        {
+          "label": "B",
+          "text": "芝麻形、有卵盖和肩峰、末端有小疣"
+        },
+        {
+          "label": "C",
+          "text": "圆形、胚膜具放射状条纹"
+        },
+        {
+          "label": "D",
+          "text": "椭圆形、卵壳薄、内含多个卵细胞"
+        },
+        {
+          "label": "E",
+          "text": "桶形、两端有透明栓"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "华支睾吸虫卵形似芝麻，一端有卵盖和肩峰，另一端有小疣，内含毛蚴。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-113",
+      "type": "single",
+      "question": "蝇类传播疾病的主要方式是()",
+      "options": [
+        {
+          "label": "A",
+          "text": "生物性传播"
+        },
+        {
+          "label": "B",
+          "text": "发育繁殖式传播"
+        },
+        {
+          "label": "C",
+          "text": "吸血传播"
+        },
+        {
+          "label": "D",
+          "text": "机械性传播"
+        },
+        {
+          "label": "E",
+          "text": "经卵传递"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "蝇类主要通过体表携带病原体及取食、排泄污染食物，以机械性传播为主。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-114",
+      "type": "single",
+      "question": "刚地弓形虫的终宿主是()",
+      "options": [
+        {
+          "label": "A",
+          "text": "人"
+        },
+        {
+          "label": "B",
+          "text": "爬行动物"
+        },
+        {
+          "label": "C",
+          "text": "啮齿类动物"
+        },
+        {
+          "label": "D",
+          "text": "食草动物"
+        },
+        {
+          "label": "E",
+          "text": "猫科动物"
+        }
+      ],
+      "answer": [
+        "E"
+      ],
+      "explanation": "刚地弓形虫的终宿主为猫科动物，在其小肠上皮细胞内完成有性生殖并排出卵囊。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-115",
+      "type": "single",
+      "question": "华支睾吸虫病最主要的临床表现是()",
+      "options": [
+        {
+          "label": "A",
+          "text": "象皮肿"
+        },
+        {
+          "label": "B",
+          "text": "癫痫发作"
+        },
+        {
+          "label": "C",
+          "text": "胆管炎、胆石症,晚期可致肝硬化"
+        },
+        {
+          "label": "D",
+          "text": "咳嗽、咯铁锈色痰"
+        },
+        {
+          "label": "E",
+          "text": "腹泻、脂肪泻"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "华支睾吸虫病主要引起胆管炎、胆石症、胆管狭窄，晚期可致肝硬化甚至胆管癌。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-116",
+      "type": "single",
+      "question": "旋毛虫病的治疗首选药物是()",
+      "options": [
+        {
+          "label": "A",
+          "text": "氯喹"
+        },
+        {
+          "label": "B",
+          "text": "奎宁"
+        },
+        {
+          "label": "C",
+          "text": "吡喹酮"
+        },
+        {
+          "label": "D",
+          "text": "甲硝唑"
+        },
+        {
+          "label": "E",
+          "text": "阿苯达唑"
+        }
+      ],
+      "answer": [
+        "E"
+      ],
+      "explanation": "旋毛虫病治疗首选阿苯达唑，可杀死肌肉内幼虫，同时需对症处理。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-117",
+      "type": "single",
+      "question": "疟疾贫血发生的原因不包括()",
+      "options": [
+        {
+          "label": "A",
+          "text": "脾功能亢进吞噬红细胞"
+        },
+        {
+          "label": "B",
+          "text": "免疫病理导致的溶血"
+        },
+        {
+          "label": "C",
+          "text": "虫体大量消耗维生素B12"
+        },
+        {
+          "label": "D",
+          "text": "骨髓造血功能受抑制"
+        },
+        {
+          "label": "E",
+          "text": "红细胞被裂殖子破坏"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "疟疾贫血由红细胞被裂殖子破坏、脾脏吞噬、免疫性溶血及骨髓造血受抑制所致，与维生素B12消耗无关。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-118",
+      "type": "single",
+      "question": "丝虫病的主要临床表现是()",
+      "options": [
+        {
+          "label": "A",
+          "text": "皮疹"
+        },
+        {
+          "label": "B",
+          "text": "贫血"
+        },
+        {
+          "label": "C",
+          "text": "咳嗽"
+        },
+        {
+          "label": "D",
+          "text": "腹痛"
+        },
+        {
+          "label": "E",
+          "text": "象皮肿"
+        }
+      ],
+      "answer": [
+        "E"
+      ],
+      "explanation": "丝虫病慢性期因淋巴管阻塞出现象皮肿，多见于下肢和阴囊。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-119",
+      "type": "single",
+      "question": "下列关于日本血吸虫生物学描述,错误的是()",
+      "options": [
+        {
+          "label": "A",
+          "text": "成虫雌雄异体"
+        },
+        {
+          "label": "B",
+          "text": "尾蚴为叉尾型尾蚴"
+        },
+        {
+          "label": "C",
+          "text": "需要一个中间宿主"
+        },
+        {
+          "label": "D",
+          "text": "囊蚴为感染期"
+        },
+        {
+          "label": "E",
+          "text": "虫卵卵壳上有一侧棘"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "日本血吸虫无囊蚴阶段，尾蚴为感染阶段；其余各项描述均正确。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-120",
+      "type": "single",
+      "question": "猪带绦虫成虫的寄生部位是()",
+      "options": [
+        {
+          "label": "A",
+          "text": "横纹肌"
+        },
+        {
+          "label": "B",
+          "text": "小肠"
+        },
+        {
+          "label": "C",
+          "text": "脑"
+        },
+        {
+          "label": "D",
+          "text": "肺脏"
+        },
+        {
+          "label": "E",
+          "text": "肝脏"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "猪带绦虫成虫寄生于人体小肠，以头节吸附于肠壁。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-121",
+      "type": "single",
+      "question": "象皮肿的发生机制是()",
+      "options": [
+        {
+          "label": "A",
+          "text": "淋巴管反复炎症、阻塞,淋巴液淤积并纤维化"
+        },
+        {
+          "label": "B",
+          "text": "动脉供血不足"
+        },
+        {
+          "label": "C",
+          "text": "低蛋白血症"
+        },
+        {
+          "label": "D",
+          "text": "静脉回流受阻"
+        },
+        {
+          "label": "E",
+          "text": "成虫直接阻塞血管"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "象皮肿由淋巴管反复炎症、内皮增生和纤维化致管腔阻塞，淋巴液淤积于组织间隙并刺激纤维组织增生而形成。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-122",
+      "type": "single",
+      "question": "布氏姜片吸虫的感染途径是()",
+      "options": [
+        {
+          "label": "A",
+          "text": "生食淡水鱼"
+        },
+        {
+          "label": "B",
+          "text": "生食含囊蚴的水生植物(菱角、荸荠等)"
+        },
+        {
+          "label": "C",
+          "text": "尾蚴经皮肤侵入"
+        },
+        {
+          "label": "D",
+          "text": "蚊虫叮咬"
+        },
+        {
+          "label": "E",
+          "text": "生食淡水蟹"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "布氏姜片吸虫囊蚴附着于菱角、荸荠、茭白等水生植物表面，人生食这些植物而感染。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-123",
+      "type": "single",
+      "question": "医学原虫生活史中,运动、摄食、增殖的阶段是()",
+      "options": [
+        {
+          "label": "A",
+          "text": "幼虫"
+        },
+        {
+          "label": "B",
+          "text": "包囊"
+        },
+        {
+          "label": "C",
+          "text": "滋养体"
+        },
+        {
+          "label": "D",
+          "text": "子孢子"
+        },
+        {
+          "label": "E",
+          "text": "虫卵"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "滋养体是原虫运动、摄食、增殖的阶段；包囊为静止阶段，不摄食、不运动、不繁殖。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-124",
+      "type": "single",
+      "question": "卫氏并殖吸虫病的主要传染源是()",
+      "options": [
+        {
+          "label": "A",
+          "text": "野猪"
+        },
+        {
+          "label": "B",
+          "text": "淡水鱼"
+        },
+        {
+          "label": "C",
+          "text": "川卷螺"
+        },
+        {
+          "label": "D",
+          "text": "患者、带虫者及保虫宿主(犬、猫、猪等)"
+        },
+        {
+          "label": "E",
+          "text": "蚊、蝇"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "卫氏并殖吸虫病的传染源为患者、带虫者及犬、猫、猪等保虫宿主。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-125",
+      "type": "single",
+      "question": "旋毛虫病的主要感染途径是()",
+      "options": [
+        {
+          "label": "A",
+          "text": "蚊虫叮咬"
+        },
+        {
+          "label": "B",
+          "text": "皮肤接触"
+        },
+        {
+          "label": "C",
+          "text": "呼吸道吸入"
+        },
+        {
+          "label": "D",
+          "text": "饮水污染"
+        },
+        {
+          "label": "E",
+          "text": "食入未煮熟的猪肉"
+        }
+      ],
+      "answer": [
+        "E"
+      ],
+      "explanation": "旋毛虫经食入含幼虫囊包的猪肉等感染，故主要感染途径为食入未煮熟的猪肉。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-126",
+      "type": "single",
+      "question": "刚地弓形虫的终宿主是()",
+      "options": [
+        {
+          "label": "A",
+          "text": "猫科动物"
+        },
+        {
+          "label": "B",
+          "text": "牛"
+        },
+        {
+          "label": "C",
+          "text": "犬"
+        },
+        {
+          "label": "D",
+          "text": "人"
+        },
+        {
+          "label": "E",
+          "text": "猪"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "刚地弓形虫的终宿主为猫科动物。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-127",
+      "type": "single",
+      "question": "钩虫病的贫血类型属于()",
+      "options": [
+        {
+          "label": "A",
+          "text": "缺铁性贫血"
+        },
+        {
+          "label": "B",
+          "text": "溶血性贫血"
+        },
+        {
+          "label": "C",
+          "text": "失血性贫血"
+        },
+        {
+          "label": "D",
+          "text": "再生障碍性贫血"
+        },
+        {
+          "label": "E",
+          "text": "巨幼细胞性贫血"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "钩虫长期吸血并致肠黏膜渗血，铁不断丢失，引起缺铁性贫血（小细胞低色素性贫血）。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-128",
+      "type": "single",
+      "question": "原虫在不良环境中形成的静止阶段是()",
+      "options": [
+        {
+          "label": "A",
+          "text": "卵囊"
+        },
+        {
+          "label": "B",
+          "text": "包囊"
+        },
+        {
+          "label": "C",
+          "text": "裂殖体"
+        },
+        {
+          "label": "D",
+          "text": "滋养体"
+        },
+        {
+          "label": "E",
+          "text": "配子体"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "包囊是原虫在不良环境中形成的静止阶段，囊壁厚、抵抗力强，起传播作用。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-129",
+      "type": "single",
+      "question": "白蛉的吸血习性为()",
+      "options": [
+        {
+          "label": "A",
+          "text": "成虫、幼虫均吸血"
+        },
+        {
+          "label": "B",
+          "text": "雌雄蛉均吸血"
+        },
+        {
+          "label": "C",
+          "text": "仅吸人血"
+        },
+        {
+          "label": "D",
+          "text": "仅雄蛉吸血"
+        },
+        {
+          "label": "E",
+          "text": "仅雌蛉吸血"
+        }
+      ],
+      "answer": [
+        "E"
+      ],
+      "explanation": "白蛉仅雌蛉吸血，雄蛉不吸血。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-130",
+      "type": "single",
+      "question": "蛔虫成虫主要寄生在人体的()",
+      "options": [
+        {
+          "label": "A",
+          "text": "直肠"
+        },
+        {
+          "label": "B",
+          "text": "盲肠"
+        },
+        {
+          "label": "C",
+          "text": "结肠"
+        },
+        {
+          "label": "D",
+          "text": "小肠"
+        },
+        {
+          "label": "E",
+          "text": "胃"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "蛔虫成虫寄生于人体小肠，以空肠、回肠为主。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-131",
+      "type": "single",
+      "question": "蚊可传播的疾病不包括()",
+      "options": [
+        {
+          "label": "A",
+          "text": "登革热"
+        },
+        {
+          "label": "B",
+          "text": "疟疾"
+        },
+        {
+          "label": "C",
+          "text": "流行性乙型脑炎"
+        },
+        {
+          "label": "D",
+          "text": "黑热病"
+        },
+        {
+          "label": "E",
+          "text": "丝虫病"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "黑热病由白蛉传播，不由蚊传播；疟疾、丝虫病、登革热、流行性乙型脑炎均可由蚊传播。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-132",
+      "type": "single",
+      "question": "人可作终宿主又可作中间宿主的寄生虫是()",
+      "options": [
+        {
+          "label": "A",
+          "text": "丝虫"
+        },
+        {
+          "label": "B",
+          "text": "肥胖带绦虫"
+        },
+        {
+          "label": "C",
+          "text": "蓝氏贾第鞭毛虫"
+        },
+        {
+          "label": "D",
+          "text": "链状带绦虫"
+        },
+        {
+          "label": "E",
+          "text": "十二指肠钩口线虫"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "链状带绦虫人食入囊尾蚴可发育为成虫（终宿主），食入虫卵则患囊尾蚴病（中间宿主），故人可兼作两种宿主。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-133",
+      "type": "single",
+      "question": "下列哪种病原体在昆虫媒介体内既发育又繁殖()",
+      "options": [
+        {
+          "label": "A",
+          "text": "乙脑病毒"
+        },
+        {
+          "label": "B",
+          "text": "阿米巴包囊"
+        },
+        {
+          "label": "C",
+          "text": "似蚓蛔线虫卵"
+        },
+        {
+          "label": "D",
+          "text": "丝虫幼虫"
+        },
+        {
+          "label": "E",
+          "text": "疟原虫"
+        }
+      ],
+      "answer": [
+        "E"
+      ],
+      "explanation": "疟原虫在蚊体内先发育（配子→合子→动合子）再繁殖（孢子增殖形成子孢子），既发育又繁殖；乙脑病毒仅增殖，丝虫幼虫仅发育。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-134",
+      "type": "single",
+      "question": "绦虫成虫的营养获取方式是()",
+      "options": [
+        {
+          "label": "A",
+          "text": "与宿主共生"
+        },
+        {
+          "label": "B",
+          "text": "经体表吸收宿主消化好的营养物质"
+        },
+        {
+          "label": "C",
+          "text": "经口摄取宿主肠内容物"
+        },
+        {
+          "label": "D",
+          "text": "吸食宿主血液"
+        },
+        {
+          "label": "E",
+          "text": "吞噬宿主组织"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "绦虫无消化道，靠体表吸收宿主肠道内已消化的营养物质。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-135",
+      "type": "single",
+      "question": "疟原虫子孢子形成的部位是()",
+      "options": [
+        {
+          "label": "A",
+          "text": "人体肝细胞"
+        },
+        {
+          "label": "B",
+          "text": "蚊胃内的合子"
+        },
+        {
+          "label": "C",
+          "text": "人体红细胞"
+        },
+        {
+          "label": "D",
+          "text": "蚊唾液腺内直接形成"
+        },
+        {
+          "label": "E",
+          "text": "蚊胃壁的卵囊内"
+        }
+      ],
+      "answer": [
+        "E"
+      ],
+      "explanation": "子孢子形成于蚊胃壁上的卵囊内，卵囊成熟后释放子孢子，经血淋巴到达唾液腺。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-136",
+      "type": "single",
+      "question": "钩虫病的临床表现不包括()",
+      "options": [
+        {
+          "label": "A",
+          "text": "关节痛"
+        },
+        {
+          "label": "B",
+          "text": "贫血"
+        },
+        {
+          "label": "C",
+          "text": "心悸"
+        },
+        {
+          "label": "D",
+          "text": "咳嗽"
+        },
+        {
+          "label": "E",
+          "text": "乏力"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "钩虫病临床表现有钩蚴性皮炎、肺部症状、贫血、乏力、心悸、异嗜症等，关节痛不是其表现。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-137",
+      "type": "single",
+      "question": "寄生虫感染的特点不包括()",
+      "options": [
+        {
+          "label": "A",
+          "text": "慢性感染多见"
+        },
+        {
+          "label": "B",
+          "text": "以急性感染为主"
+        },
+        {
+          "label": "C",
+          "text": "儿童感染率较高"
+        },
+        {
+          "label": "D",
+          "text": "带虫者常见"
+        },
+        {
+          "label": "E",
+          "text": "多寄生现象多见"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "寄生虫感染以慢性感染和隐性感染多见，带虫者常见，并常有多寄生现象，儿童感染率较高；“以急性感染为主”不符合其特点。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-138",
+      "type": "single",
+      "question": "班氏吴策线虫和马来布鲁线虫(丝虫)的感染阶段是()",
+      "options": [
+        {
+          "label": "A",
+          "text": "杆状蚴"
+        },
+        {
+          "label": "B",
+          "text": "微丝蚴"
+        },
+        {
+          "label": "C",
+          "text": "虫卵"
+        },
+        {
+          "label": "D",
+          "text": "丝状蚴"
+        },
+        {
+          "label": "E",
+          "text": "囊包"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "丝虫的感染阶段为在蚊体内发育的感染性幼虫（丝状蚴），经蚊叮咬进入人体。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-139",
+      "type": "single",
+      "question": "细粒棘球绦虫的致病阶段是()",
+      "options": [
+        {
+          "label": "A",
+          "text": "成虫"
+        },
+        {
+          "label": "B",
+          "text": "虫卵"
+        },
+        {
+          "label": "C",
+          "text": "六钩蚴"
+        },
+        {
+          "label": "D",
+          "text": "原头蚴"
+        },
+        {
+          "label": "E",
+          "text": "棘球蚴"
+        }
+      ],
+      "answer": [
+        "E"
+      ],
+      "explanation": "细粒棘球绦虫的致病阶段为棘球蚴（幼虫），引起棘球蚴病。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-140",
+      "type": "single",
+      "question": "在影响疟疾流行的自然因素中最重要的是()",
+      "options": [
+        {
+          "label": "A",
+          "text": "植被"
+        },
+        {
+          "label": "B",
+          "text": "海拔"
+        },
+        {
+          "label": "C",
+          "text": "温度"
+        },
+        {
+          "label": "D",
+          "text": "阳光"
+        },
+        {
+          "label": "E",
+          "text": "土壤"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "影响疟疾流行的自然因素中温度最重要，温度直接影响蚊体内孢子增殖速度和按蚊活动。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-141",
+      "type": "single",
+      "question": "蛲虫的感染阶段是()",
+      "options": [
+        {
+          "label": "A",
+          "text": "成虫"
+        },
+        {
+          "label": "B",
+          "text": "感染性虫卵"
+        },
+        {
+          "label": "C",
+          "text": "幼虫"
+        },
+        {
+          "label": "D",
+          "text": "丝状蚴"
+        },
+        {
+          "label": "E",
+          "text": "囊包蚴"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "蛲虫的感染阶段为感染性虫卵。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-142",
+      "type": "single",
+      "question": "下列吸虫中,不属于经口感染的是()",
+      "options": [
+        {
+          "label": "A",
+          "text": "卫氏并殖吸虫"
+        },
+        {
+          "label": "B",
+          "text": "布氏姜片吸虫"
+        },
+        {
+          "label": "C",
+          "text": "日本血吸虫"
+        },
+        {
+          "label": "D",
+          "text": "华支睾吸虫"
+        },
+        {
+          "label": "E",
+          "text": "斯氏狸殖吸虫"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "日本血吸虫以尾蚴经皮肤感染，其余吸虫（并殖、姜片、华支睾、斯氏狸殖）均经口食入囊蚴感染。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-143",
+      "type": "single",
+      "question": "人体猪带绦虫病的感染途径和感染阶段为()",
+      "options": [
+        {
+          "label": "A",
+          "text": "经皮肤感染猪囊尾蚴"
+        },
+        {
+          "label": "B",
+          "text": "经口食入猪囊尾蚴"
+        },
+        {
+          "label": "C",
+          "text": "经胎盘感染六钩蚴"
+        },
+        {
+          "label": "D",
+          "text": "经皮肤感染六钩蚴"
+        },
+        {
+          "label": "E",
+          "text": "经口食入猪带绦虫卵"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "人体猪带绦虫病（成虫感染）因食入含囊尾蚴的猪肉而获得；食入虫卵则患囊尾蚴病。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-144",
+      "type": "single",
+      "question": "我国流行的丝虫种类是()",
+      "options": [
+        {
+          "label": "A",
+          "text": "罗阿罗阿丝虫、盘尾丝虫"
+        },
+        {
+          "label": "B",
+          "text": "班氏吴策线虫、罗阿罗阿丝虫"
+        },
+        {
+          "label": "C",
+          "text": "常现曼森线虫、链尾曼森线虫"
+        },
+        {
+          "label": "D",
+          "text": "马来布鲁线虫、盘尾丝虫"
+        },
+        {
+          "label": "E",
+          "text": "班氏吴策线虫、马来布鲁线虫"
+        }
+      ],
+      "answer": [
+        "E"
+      ],
+      "explanation": "我国流行的是班氏吴策线虫和马来布鲁线虫。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-145",
+      "type": "single",
+      "question": "华支睾吸虫导致的主要病理损害是患者的()",
+      "options": [
+        {
+          "label": "A",
+          "text": "结肠炎"
+        },
+        {
+          "label": "B",
+          "text": "肝的次级胆管受损"
+        },
+        {
+          "label": "C",
+          "text": "十二指肠溃疡"
+        },
+        {
+          "label": "D",
+          "text": "胰腺坏死"
+        },
+        {
+          "label": "E",
+          "text": "肝脏脂肪变性"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "华支睾吸虫寄生于肝内次级胆管，引起管壁增厚、胆管炎及周围肝组织病变。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-146",
+      "type": "single",
+      "question": "理论上人既可作为中间宿主,又可作为终宿主的寄生虫是()",
+      "options": [
+        {
+          "label": "A",
+          "text": "旋毛形线虫"
+        },
+        {
+          "label": "B",
+          "text": "卫氏并殖吸虫"
+        },
+        {
+          "label": "C",
+          "text": "似蚓蛔线虫"
+        },
+        {
+          "label": "D",
+          "text": "十二指肠钩虫"
+        },
+        {
+          "label": "E",
+          "text": "布氏姜片吸虫"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "旋毛虫成虫和幼虫寄生于同一宿主，人食入囊包后成虫在小肠（人为终宿主），幼虫在肌肉内发育（人兼作中间宿主）。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-147",
+      "type": "single",
+      "question": "预防棘球蚴病的关键措施是()",
+      "options": [
+        {
+          "label": "A",
+          "text": "灭蚊防蚊"
+        },
+        {
+          "label": "B",
+          "text": "不生食溪蟹、蝲蛄"
+        },
+        {
+          "label": "C",
+          "text": "不生食淡水鱼虾"
+        },
+        {
+          "label": "D",
+          "text": "不生食猪肉"
+        },
+        {
+          "label": "E",
+          "text": "定期为犬驱虫、管理犬粪、防止犬粪污染食物和水源"
+        }
+      ],
+      "answer": [
+        "E"
+      ],
+      "explanation": "预防棘球蚴病的关键是控制犬的感染：定期为犬驱虫、管理犬粪、防止犬粪污染食物和水源。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-148",
+      "type": "single",
+      "question": "细粒棘球绦虫的中间宿主是()",
+      "options": [
+        {
+          "label": "A",
+          "text": "犬"
+        },
+        {
+          "label": "B",
+          "text": "蛙"
+        },
+        {
+          "label": "C",
+          "text": "鼠"
+        },
+        {
+          "label": "D",
+          "text": "猫"
+        },
+        {
+          "label": "E",
+          "text": "羊、牛、人"
+        }
+      ],
+      "answer": [
+        "E"
+      ],
+      "explanation": "细粒棘球绦虫的中间宿主为羊、牛等食草动物及人。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-149",
+      "type": "single",
+      "question": "疟原虫对人体致病的主要阶段是()",
+      "options": [
+        {
+          "label": "A",
+          "text": "子孢子"
+        },
+        {
+          "label": "B",
+          "text": "红细胞外期"
+        },
+        {
+          "label": "C",
+          "text": "动合子"
+        },
+        {
+          "label": "D",
+          "text": "红细胞内期"
+        },
+        {
+          "label": "E",
+          "text": "配子体"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "疟原虫致病主要由红细胞内期裂体增殖引起，红细胞内期是致病的主要阶段。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-150",
+      "type": "single",
+      "question": "蓝氏贾第鞭毛虫感染典型的临床表现是()",
+      "options": [
+        {
+          "label": "A",
+          "text": "象皮肿"
+        },
+        {
+          "label": "B",
+          "text": "高热、抽搐"
+        },
+        {
+          "label": "C",
+          "text": "腹泻、腹胀、脂肪泻及吸收不良"
+        },
+        {
+          "label": "D",
+          "text": "肛周瘙痒"
+        },
+        {
+          "label": "E",
+          "text": "肝区疼痛、黄疸"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "贾第虫病典型表现为腹泻（水样或脂肪性）、腹胀、排气多及吸收不良，可致体重减轻。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-151",
+      "type": "single",
+      "question": "蛔虫的受精卵在外界发育为感染性虫卵需要()",
+      "options": [
+        {
+          "label": "A",
+          "text": "适宜温度和湿度"
+        },
+        {
+          "label": "B",
+          "text": "低温环境"
+        },
+        {
+          "label": "C",
+          "text": "水中"
+        },
+        {
+          "label": "D",
+          "text": "缺氧环境"
+        },
+        {
+          "label": "E",
+          "text": "宿主体内"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "蛔虫受精卵在适宜温度（约21~30℃）、湿度、荫蔽和氧气条件下经2~3周发育为含幼虫的感染性虫卵。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-152",
+      "type": "single",
+      "question": "孕妇感染弓形虫,可发生()",
+      "options": [
+        {
+          "label": "A",
+          "text": "蚊虫叮咬传给胎儿"
+        },
+        {
+          "label": "B",
+          "text": "胎盘传播,造成胎儿畸形、流产"
+        },
+        {
+          "label": "C",
+          "text": "经呼吸道传给胎儿"
+        },
+        {
+          "label": "D",
+          "text": "不会传给胎儿"
+        },
+        {
+          "label": "E",
+          "text": "仅造成孕妇严重贫血"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "孕妇感染弓形虫后，原虫可经胎盘传播给胎儿，引起先天性弓形虫病，导致畸形、流产、死胎等。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-153",
+      "type": "single",
+      "question": "旋毛虫病的预防措施是()",
+      "options": [
+        {
+          "label": "A",
+          "text": "防蚊灭蚊,避免蚊虫叮咬"
+        },
+        {
+          "label": "B",
+          "text": "消灭钉螺,加强疫水管理"
+        },
+        {
+          "label": "C",
+          "text": "接种疫苗"
+        },
+        {
+          "label": "D",
+          "text": "加强粪便管理,粪便无害化处理"
+        },
+        {
+          "label": "E",
+          "text": "不生食或半生食猪肉、野猪肉等肉类"
+        }
+      ],
+      "answer": [
+        "E"
+      ],
+      "explanation": "旋毛虫预防关键是不生食或半生食猪肉、野猪肉等肉类，并加强肉类检疫。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-154",
+      "type": "single",
+      "question": "阿米巴痢疾典型的粪便性状是()",
+      "options": [
+        {
+          "label": "A",
+          "text": "腥臭的暗红色果酱样便"
+        },
+        {
+          "label": "B",
+          "text": "脓血便伴里急后重"
+        },
+        {
+          "label": "C",
+          "text": "蛋花汤样便"
+        },
+        {
+          "label": "D",
+          "text": "米泔水样便"
+        },
+        {
+          "label": "E",
+          "text": "柏油样便"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "阿米巴痢疾粪便呈暗红色、腥臭的果酱样，由滋养体溶解肠壁组织所致；脓血便伴里急后重是细菌性痢疾的特点。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-155",
+      "type": "single",
+      "question": "检查阴道毛滴虫常用方法()",
+      "options": [
+        {
+          "label": "A",
+          "text": "阴道内窥镜检查"
+        },
+        {
+          "label": "B",
+          "text": "血液涂片法"
+        },
+        {
+          "label": "C",
+          "text": "尿液检查法"
+        },
+        {
+          "label": "D",
+          "text": "阴道分泌物生理盐水镜检"
+        },
+        {
+          "label": "E",
+          "text": "粪便检查法"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "检查阴道毛滴虫常用阴道分泌物（后穹窿分泌物）生理盐水涂片镜检，可见活动的滋养体。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-156",
+      "type": "single",
+      "question": "目前治疗日本血吸虫病的首选药物是()",
+      "options": [
+        {
+          "label": "A",
+          "text": "吡喹酮"
+        },
+        {
+          "label": "B",
+          "text": "硝硫氰胺"
+        },
+        {
+          "label": "C",
+          "text": "呋喃丙胺"
+        },
+        {
+          "label": "D",
+          "text": "酒石酸锑钾"
+        },
+        {
+          "label": "E",
+          "text": "血防-846"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "日本血吸虫病首选吡喹酮治疗，具有高效、低毒、疗程短的特点。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-157",
+      "type": "single",
+      "question": "班氏吴策线虫主要寄生于()",
+      "options": [
+        {
+          "label": "A",
+          "text": "深部淋巴系统"
+        },
+        {
+          "label": "B",
+          "text": "血液"
+        },
+        {
+          "label": "C",
+          "text": "皮下组织"
+        },
+        {
+          "label": "D",
+          "text": "横纹肌"
+        },
+        {
+          "label": "E",
+          "text": "浅部淋巴系统"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "班氏吴策线虫主要寄生于深部淋巴系统（腹腔、精索、下肢等），马来丝虫多在浅部。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-158",
+      "type": "single",
+      "question": "黑热病患者全血细胞减少的主要原因是()",
+      "options": [
+        {
+          "label": "A",
+          "text": "脾功能亢进及骨髓造血功能受抑制"
+        },
+        {
+          "label": "B",
+          "text": "重度营养不良"
+        },
+        {
+          "label": "C",
+          "text": "虫体直接破坏红细胞"
+        },
+        {
+          "label": "D",
+          "text": "急性溶血"
+        },
+        {
+          "label": "E",
+          "text": "反复出血"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "黑热病全血细胞减少主要由脾功能亢进和骨髓造血功能受抑制引起。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-159",
+      "type": "single",
+      "question": "钩虫病患者出现“异嗜症”是指()",
+      "options": [
+        {
+          "label": "A",
+          "text": "喜食生米"
+        },
+        {
+          "label": "B",
+          "text": "厌食"
+        },
+        {
+          "label": "C",
+          "text": "喜食泥土、煤渣等非食物物质"
+        },
+        {
+          "label": "D",
+          "text": "进食后反复呕吐"
+        },
+        {
+          "label": "E",
+          "text": "暴饮暴食"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "异嗜症指患者喜食泥土、煤渣、墙皮等非食物物质，与钩虫所致缺铁及营养缺乏有关。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-160",
+      "type": "single",
+      "question": "生食蝲蛄或石蟹可能感染()",
+      "options": [
+        {
+          "label": "A",
+          "text": "华支睾吸虫"
+        },
+        {
+          "label": "B",
+          "text": "肝片形吸虫"
+        },
+        {
+          "label": "C",
+          "text": "日本血吸虫"
+        },
+        {
+          "label": "D",
+          "text": "卫氏并殖吸虫"
+        },
+        {
+          "label": "E",
+          "text": "布氏姜片虫"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "生食蝲蛄、石蟹（溪蟹）可感染卫氏并殖吸虫囊蚴。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-161",
+      "type": "single",
+      "question": "丝虫的中间宿主是()",
+      "options": [
+        {
+          "label": "A",
+          "text": "蚊子"
+        },
+        {
+          "label": "B",
+          "text": "蟑螂"
+        },
+        {
+          "label": "C",
+          "text": "苍蝇"
+        },
+        {
+          "label": "D",
+          "text": "跳蚤"
+        },
+        {
+          "label": "E",
+          "text": "白蛉"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "丝虫的中间宿主为蚊（班氏吴策线虫—库蚊，马来布鲁线虫—按蚊）。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-162",
+      "type": "single",
+      "question": "旋毛虫幼虫主要寄生在人体的()",
+      "options": [
+        {
+          "label": "A",
+          "text": "脑组织"
+        },
+        {
+          "label": "B",
+          "text": "肝脏"
+        },
+        {
+          "label": "C",
+          "text": "肺部"
+        },
+        {
+          "label": "D",
+          "text": "横纹肌"
+        },
+        {
+          "label": "E",
+          "text": "小肠"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "旋毛虫幼虫寄生于横纹肌（膈肌、舌肌、腓肠肌等），形成幼虫囊包。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-163",
+      "type": "single",
+      "question": "华支睾吸虫病治疗的首选药物是()",
+      "options": [
+        {
+          "label": "A",
+          "text": "乙胺嗪"
+        },
+        {
+          "label": "B",
+          "text": "葡萄糖酸锑钠"
+        },
+        {
+          "label": "C",
+          "text": "甲硝唑"
+        },
+        {
+          "label": "D",
+          "text": "氯喹"
+        },
+        {
+          "label": "E",
+          "text": "吡喹酮"
+        }
+      ],
+      "answer": [
+        "E"
+      ],
+      "explanation": "华支睾吸虫病首选吡喹酮治疗。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-164",
+      "type": "single",
+      "question": "弓形虫在人体内的主要致病阶段是()",
+      "options": [
+        {
+          "label": "A",
+          "text": "速殖子"
+        },
+        {
+          "label": "B",
+          "text": "配子体"
+        },
+        {
+          "label": "C",
+          "text": "裂殖体"
+        },
+        {
+          "label": "D",
+          "text": "卵囊"
+        },
+        {
+          "label": "E",
+          "text": "子孢子"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "弓形虫在人体内的主要致病阶段为速殖子（滋养体），在细胞内迅速增殖并破坏细胞。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-165",
+      "type": "single",
+      "question": "可引起自体内感染的寄生虫是()",
+      "options": [
+        {
+          "label": "A",
+          "text": "链状带绦虫"
+        },
+        {
+          "label": "B",
+          "text": "十二指肠钩口线虫"
+        },
+        {
+          "label": "C",
+          "text": "犬复孔绦虫"
+        },
+        {
+          "label": "D",
+          "text": "曼氏迭宫绦虫"
+        },
+        {
+          "label": "E",
+          "text": "肥胖带绦虫"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "链状带绦虫可因孕节或虫卵在肠道内逆行入胃，或因手污染虫卵而自身感染，导致囊尾蚴病。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-166",
+      "type": "single",
+      "question": "卫氏并殖吸虫的第一中间宿主是()",
+      "options": [
+        {
+          "label": "A",
+          "text": "川卷螺"
+        },
+        {
+          "label": "B",
+          "text": "拟钉螺"
+        },
+        {
+          "label": "C",
+          "text": "扁卷螺"
+        },
+        {
+          "label": "D",
+          "text": "豆螺"
+        },
+        {
+          "label": "E",
+          "text": "钉螺"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "卫氏并殖吸虫第一中间宿主为川卷螺，第二中间宿主为溪蟹、蝲蛄。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-167",
+      "type": "single",
+      "question": "日本血吸虫对人的危害主要是由于虫卵()",
+      "options": [
+        {
+          "label": "A",
+          "text": "机械性阻塞血管"
+        },
+        {
+          "label": "B",
+          "text": "引起贫血"
+        },
+        {
+          "label": "C",
+          "text": "分泌的可溶性虫卵抗原(SEA)导致虫卵肉芽肿形成"
+        },
+        {
+          "label": "D",
+          "text": "虫卵死亡后造成周围组织的超敏反应"
+        },
+        {
+          "label": "E",
+          "text": "沉积在组织、器官中压迫周围组织"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "日本血吸虫对人的危害主要来自虫卵，其可溶性虫卵抗原引起虫卵肉芽肿，而非单纯机械阻塞。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-168",
+      "type": "single",
+      "question": "牛带绦虫的感染阶段是()",
+      "options": [
+        {
+          "label": "A",
+          "text": "囊尾蚴"
+        },
+        {
+          "label": "B",
+          "text": "虫卵"
+        },
+        {
+          "label": "C",
+          "text": "裂头蚴"
+        },
+        {
+          "label": "D",
+          "text": "六钩蚴"
+        },
+        {
+          "label": "E",
+          "text": "似囊尾蚴"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "牛带绦虫的感染阶段为囊尾蚴，人食入含囊尾蚴的牛肉而感染。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-169",
+      "type": "single",
+      "question": "诊断脑囊虫病时,有重要意义的临床表现是()",
+      "options": [
+        {
+          "label": "A",
+          "text": "咳嗽和呼吸困难"
+        },
+        {
+          "label": "B",
+          "text": "恶心、呕吐和腹泻"
+        },
+        {
+          "label": "C",
+          "text": "皮下游走性结节"
+        },
+        {
+          "label": "D",
+          "text": "癫痫发作,颅内压增高和神经精神症状"
+        },
+        {
+          "label": "E",
+          "text": "视力下降"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "脑囊尾蚴病以癫痫发作、颅内压增高和神经精神症状为重要诊断线索和常见表现。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-170",
+      "type": "single",
+      "question": "日本血吸虫童虫自皮肤钻入后,移行途中必经过的器官是()",
+      "options": [
+        {
+          "label": "A",
+          "text": "肾"
+        },
+        {
+          "label": "B",
+          "text": "脾"
+        },
+        {
+          "label": "C",
+          "text": "肺"
+        },
+        {
+          "label": "D",
+          "text": "脑"
+        },
+        {
+          "label": "E",
+          "text": "肝"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "日本血吸虫童虫经皮肤进入血流后，依次经肺、心、肝至门静脉系统，肺是必经器官。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-171",
+      "type": "single",
+      "question": "日本血吸虫的主要保虫宿主是()",
+      "options": [
+        {
+          "label": "A",
+          "text": "溪蟹"
+        },
+        {
+          "label": "B",
+          "text": "钉螺"
+        },
+        {
+          "label": "C",
+          "text": "蚊"
+        },
+        {
+          "label": "D",
+          "text": "牛、羊等哺乳动物"
+        },
+        {
+          "label": "E",
+          "text": "淡水鱼"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "日本血吸虫的主要保虫宿主为牛、羊等哺乳动物，其中耕牛最重要。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-172",
+      "type": "single",
+      "question": "蓝氏贾第鞭毛虫主要寄生于宿主的()",
+      "options": [
+        {
+          "label": "A",
+          "text": "十二指肠"
+        },
+        {
+          "label": "B",
+          "text": "直肠"
+        },
+        {
+          "label": "C",
+          "text": "回肠"
+        },
+        {
+          "label": "D",
+          "text": "回盲部"
+        },
+        {
+          "label": "E",
+          "text": "结肠"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "蓝氏贾第鞭毛虫主要寄生于十二指肠（及空肠上部），以吸盘附着于肠壁。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-173",
+      "type": "single",
+      "question": "机会致病性寄生虫是指()",
+      "options": [
+        {
+          "label": "A",
+          "text": "偶然感染的寄生虫"
+        },
+        {
+          "label": "B",
+          "text": "免疫功能低下时致病的寄生虫"
+        },
+        {
+          "label": "C",
+          "text": "随机感染的寄生虫"
+        },
+        {
+          "label": "D",
+          "text": "免疫功能正常时致病的寄生虫"
+        },
+        {
+          "label": "E",
+          "text": "暂时寄生的寄生虫"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "机会致病性寄生虫指在宿主免疫功能低下时致病的寄生虫，如弓形虫、隐孢子虫、贾第虫等。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-174",
+      "type": "single",
+      "question": "丝虫病的防治措施不包括()",
+      "options": [
+        {
+          "label": "A",
+          "text": "环境治理"
+        },
+        {
+          "label": "B",
+          "text": "灭蚊防蚊"
+        },
+        {
+          "label": "C",
+          "text": "治疗患者"
+        },
+        {
+          "label": "D",
+          "text": "改善卫生习惯"
+        },
+        {
+          "label": "E",
+          "text": "接种疫苗"
+        }
+      ],
+      "answer": [
+        "E"
+      ],
+      "explanation": "丝虫病防治包括灭蚊防蚊、治疗患者和带虫者、改善环境卫生等，目前尚无有效疫苗。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-175",
+      "type": "single",
+      "question": "微丝蚴在外周血中呈夜现周期性,其主要原因是()",
+      "options": [
+        {
+          "label": "A",
+          "text": "白天被脾脏清除,夜间重新释放"
+        },
+        {
+          "label": "B",
+          "text": "与媒介蚊的活动及宿主作息节律有关"
+        },
+        {
+          "label": "C",
+          "text": "夜间血液浓缩"
+        },
+        {
+          "label": "D",
+          "text": "夜间体温升高"
+        },
+        {
+          "label": "E",
+          "text": "微丝蚴在白天全部死亡"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "微丝蚴夜现周期性与媒介蚊夜间活动及宿主睡眠作息节律相适应，有利于被蚊摄取。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-176",
+      "type": "single",
+      "question": "华支睾吸虫的第一、第二中间宿主分别是()",
+      "options": [
+        {
+          "label": "A",
+          "text": "豆螺;淡水鱼虾"
+        },
+        {
+          "label": "B",
+          "text": "拟钉螺;石蟹"
+        },
+        {
+          "label": "C",
+          "text": "川卷螺;蝲蛄"
+        },
+        {
+          "label": "D",
+          "text": "钉螺;淡水鱼"
+        },
+        {
+          "label": "E",
+          "text": "椎实螺;淡水虾"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "华支睾吸虫的第一中间宿主为豆螺（纹沼螺等），第二中间宿主为淡水鱼、淡水虾。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-177",
+      "type": "single",
+      "question": "蓝氏贾第鞭毛虫的感染阶段是()",
+      "options": [
+        {
+          "label": "A",
+          "text": "滋养体"
+        },
+        {
+          "label": "B",
+          "text": "裂殖体"
+        },
+        {
+          "label": "C",
+          "text": "子孢子"
+        },
+        {
+          "label": "D",
+          "text": "包囊"
+        },
+        {
+          "label": "E",
+          "text": "卵囊"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "蓝氏贾第鞭毛虫的感染阶段为四核包囊。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-178",
+      "type": "single",
+      "question": "寄生虫病流行的季节性主要取决于()",
+      "options": [
+        {
+          "label": "A",
+          "text": "媒介节肢动物消长及人群接触疫水(疫土)的机会"
+        },
+        {
+          "label": "B",
+          "text": "治疗药物的可及性"
+        },
+        {
+          "label": "C",
+          "text": "宿主遗传背景"
+        },
+        {
+          "label": "D",
+          "text": "人群性别构成"
+        },
+        {
+          "label": "E",
+          "text": "虫体抗原变异"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "寄生虫病流行的季节性主要与媒介节肢动物的消长季节及人群接触疫水、疫土的机会有关。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-179",
+      "type": "single",
+      "question": "钩虫成虫的主要寄生部位是()",
+      "options": [
+        {
+          "label": "A",
+          "text": "小肠上段"
+        },
+        {
+          "label": "B",
+          "text": "结肠"
+        },
+        {
+          "label": "C",
+          "text": "直肠"
+        },
+        {
+          "label": "D",
+          "text": "盲肠"
+        },
+        {
+          "label": "E",
+          "text": "胃"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "钩虫成虫寄生于小肠上段（十二指肠、空肠），以口囊吸附肠壁吸血。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-180",
+      "type": "single",
+      "question": "输血可传播下列哪种原虫病()",
+      "options": [
+        {
+          "label": "A",
+          "text": "阿米巴痢疾"
+        },
+        {
+          "label": "B",
+          "text": "滴虫病"
+        },
+        {
+          "label": "C",
+          "text": "疟疾"
+        },
+        {
+          "label": "D",
+          "text": "贾第虫病"
+        },
+        {
+          "label": "E",
+          "text": "蛔虫病"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "疟疾可经输血传播（输入含红内期疟原虫的血液），其他原虫病不经输血传播。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-181",
+      "type": "single",
+      "question": "检测循环抗原的主要意义是()",
+      "options": [
+        {
+          "label": "A",
+          "text": "鉴别虫种形态"
+        },
+        {
+          "label": "B",
+          "text": "判断既往感染"
+        },
+        {
+          "label": "C",
+          "text": "判断宿主免疫状态"
+        },
+        {
+          "label": "D",
+          "text": "早期诊断和疗效考核"
+        },
+        {
+          "label": "E",
+          "text": "评估媒介密度"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "检测循环抗原有早期诊断价值，且抗原水平随虫体死亡而下降，故可用于疗效考核。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-182",
+      "type": "single",
+      "question": "下列哪一项是原虫的无性生殖方式()",
+      "options": [
+        {
+          "label": "A",
+          "text": "配子生殖"
+        },
+        {
+          "label": "B",
+          "text": "接合生殖"
+        },
+        {
+          "label": "C",
+          "text": "孢子生殖(有性后)"
+        },
+        {
+          "label": "D",
+          "text": "二分裂"
+        },
+        {
+          "label": "E",
+          "text": "雌雄交配"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "二分裂、裂体增殖等为无性生殖；配子生殖、接合生殖和孢子生殖属有性生殖方式。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-183",
+      "type": "single",
+      "question": "诊断蓝氏贾第鞭毛虫病最常用的方法是()",
+      "options": [
+        {
+          "label": "A",
+          "text": "粪便涂片查包囊和滋养体"
+        },
+        {
+          "label": "B",
+          "text": "夜间采血查微丝蚴"
+        },
+        {
+          "label": "C",
+          "text": "痰液检查"
+        },
+        {
+          "label": "D",
+          "text": "直肠黏膜活组织检查"
+        },
+        {
+          "label": "E",
+          "text": "骨髓穿刺涂片"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "贾第虫病最常用粪便生理盐水涂片查滋养体、碘液染色查包囊。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-184",
+      "type": "single",
+      "question": "旋毛虫病的临床表现一般依次分为()",
+      "options": [
+        {
+          "label": "A",
+          "text": "前驱期、极期、恢复期"
+        },
+        {
+          "label": "B",
+          "text": "肠外期、肠内期、恢复期"
+        },
+        {
+          "label": "C",
+          "text": "肠道期、肌肉期、恢复期"
+        },
+        {
+          "label": "D",
+          "text": "幼虫移行期、囊包形成期、恢复期"
+        },
+        {
+          "label": "E",
+          "text": "潜伏期、发热期、恢复期"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "旋毛虫病临床经过分肠道期（幼虫侵入肠黏膜）、肌肉期（幼虫移行至肌肉）和恢复期。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-185",
+      "type": "single",
+      "question": "诊断蛲虫病常用的方法是()",
+      "options": [
+        {
+          "label": "A",
+          "text": "尿液检查"
+        },
+        {
+          "label": "B",
+          "text": "肛周透明胶纸法"
+        },
+        {
+          "label": "C",
+          "text": "痰液检查"
+        },
+        {
+          "label": "D",
+          "text": "粪便涂片法"
+        },
+        {
+          "label": "E",
+          "text": "血清学检查"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "蛲虫病诊断首选肛周透明胶纸法（或棉拭子法）查虫卵，阳性率高于粪便检查。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-186",
+      "type": "single",
+      "question": "吸虫成虫具有()",
+      "options": [
+        {
+          "label": "A",
+          "text": "顶突和小钩"
+        },
+        {
+          "label": "B",
+          "text": "口吸盘和腹吸盘"
+        },
+        {
+          "label": "C",
+          "text": "口吸盘、腹吸盘和小钩"
+        },
+        {
+          "label": "D",
+          "text": "腹吸盘、小钩和顶突"
+        },
+        {
+          "label": "E",
+          "text": "口吸盘、小钩和顶突"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "吸虫成虫有口吸盘和腹吸盘，无顶突和小钩（顶突、小钩为绦虫头节结构）。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-187",
+      "type": "single",
+      "question": "可侵入人体眼部的寄生虫是()",
+      "options": [
+        {
+          "label": "A",
+          "text": "旋毛形线虫成虫"
+        },
+        {
+          "label": "B",
+          "text": "溶组织内阿米巴包囊"
+        },
+        {
+          "label": "C",
+          "text": "链状带绦虫囊尾蚴"
+        },
+        {
+          "label": "D",
+          "text": "肥胖带绦虫囊尾蚴"
+        },
+        {
+          "label": "E",
+          "text": "蠕形住肠线虫虫卵"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "链状带绦虫囊尾蚴可寄生于眼部，引起视力障碍甚至失明。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-188",
+      "type": "single",
+      "question": "避免生食或半生食溪蟹、蝲蛄可预防感染的寄生虫是()",
+      "options": [
+        {
+          "label": "A",
+          "text": "布氏姜片吸虫"
+        },
+        {
+          "label": "B",
+          "text": "卫氏并殖吸虫"
+        },
+        {
+          "label": "C",
+          "text": "日本血吸虫"
+        },
+        {
+          "label": "D",
+          "text": "华支睾吸虫"
+        },
+        {
+          "label": "E",
+          "text": "旋毛形线虫"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "不生食溪蟹、蝲蛄是预防卫氏并殖吸虫病的有效措施。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-189",
+      "type": "single",
+      "question": "吃未煮熟的猪肉,可感染下列哪种寄生虫()",
+      "options": [
+        {
+          "label": "A",
+          "text": "似蚓蛔线虫"
+        },
+        {
+          "label": "B",
+          "text": "丝虫"
+        },
+        {
+          "label": "C",
+          "text": "布氏姜片吸虫"
+        },
+        {
+          "label": "D",
+          "text": "链状带绦虫"
+        },
+        {
+          "label": "E",
+          "text": "毛首鞭形线虫"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "食入未煮熟、含囊尾蚴的猪肉可感染链状带绦虫（成虫）。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-190",
+      "type": "single",
+      "question": "卫氏并殖吸虫成虫在人体内主要形成()",
+      "options": [
+        {
+          "label": "A",
+          "text": "肝胆管结石"
+        },
+        {
+          "label": "B",
+          "text": "肺内囊肿"
+        },
+        {
+          "label": "C",
+          "text": "肠壁溃疡"
+        },
+        {
+          "label": "D",
+          "text": "脑内脓肿"
+        },
+        {
+          "label": "E",
+          "text": "皮下包囊"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "卫氏并殖吸虫成虫在肺内形成囊肿，囊内含虫体、虫卵和血液等内容物。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-191",
+      "type": "single",
+      "question": "阴道毛滴虫主要传播途径是()",
+      "options": [
+        {
+          "label": "A",
+          "text": "经媒介昆虫叮咬"
+        },
+        {
+          "label": "B",
+          "text": "经口"
+        },
+        {
+          "label": "C",
+          "text": "性接触传播"
+        },
+        {
+          "label": "D",
+          "text": "经皮肤"
+        },
+        {
+          "label": "E",
+          "text": "经胎盘"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "阴道毛滴虫主要经性接触传播。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-192",
+      "type": "single",
+      "question": "钩虫的主要感染途径是()",
+      "options": [
+        {
+          "label": "A",
+          "text": "输血"
+        },
+        {
+          "label": "B",
+          "text": "丝状蚴经皮肤钻入"
+        },
+        {
+          "label": "C",
+          "text": "蚊虫叮咬"
+        },
+        {
+          "label": "D",
+          "text": "胎盘传播"
+        },
+        {
+          "label": "E",
+          "text": "经口食入感染期虫卵"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "钩虫主要经皮肤感染，丝状蚴钻入皮肤。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-193",
+      "type": "single",
+      "question": "黑热病病原学诊断最常用且安全的方法是()",
+      "options": [
+        {
+          "label": "A",
+          "text": "动物接种"
+        },
+        {
+          "label": "B",
+          "text": "脾穿刺涂片"
+        },
+        {
+          "label": "C",
+          "text": "骨髓穿刺涂片查无鞭毛体"
+        },
+        {
+          "label": "D",
+          "text": "淋巴结活检"
+        },
+        {
+          "label": "E",
+          "text": "厚血膜涂片"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "黑热病病原诊断最常用且安全的是骨髓穿刺涂片查见无鞭毛体；脾穿刺检出率高但危险性大。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-194",
+      "type": "single",
+      "question": "阴道毛滴虫的感染阶段是()",
+      "options": [
+        {
+          "label": "A",
+          "text": "卵囊"
+        },
+        {
+          "label": "B",
+          "text": "包囊前期"
+        },
+        {
+          "label": "C",
+          "text": "成熟包囊"
+        },
+        {
+          "label": "D",
+          "text": "滋养体"
+        },
+        {
+          "label": "E",
+          "text": "滋养体和包囊"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "阴道毛滴虫的感染阶段为滋养体。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-195",
+      "type": "single",
+      "question": "丝虫病急性期的典型表现是()",
+      "options": [
+        {
+          "label": "A",
+          "text": "淋巴管炎、淋巴结炎及丝虫热"
+        },
+        {
+          "label": "B",
+          "text": "乳糜尿"
+        },
+        {
+          "label": "C",
+          "text": "鞘膜积液"
+        },
+        {
+          "label": "D",
+          "text": "肛周瘙痒"
+        },
+        {
+          "label": "E",
+          "text": "象皮肿"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "丝虫病急性期表现为淋巴管炎、淋巴结炎（“流火”）及丝虫热。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-196",
+      "type": "single",
+      "question": "重度鞭虫感染可引起()",
+      "options": [
+        {
+          "label": "A",
+          "text": "直肠脱垂和贫血"
+        },
+        {
+          "label": "B",
+          "text": "象皮肿"
+        },
+        {
+          "label": "C",
+          "text": "肺囊肿"
+        },
+        {
+          "label": "D",
+          "text": "癫痫发作"
+        },
+        {
+          "label": "E",
+          "text": "胆管炎"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "重度鞭虫感染因长期腹泻、里急后重可致直肠脱垂，并因慢性失血引起贫血。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-197",
+      "type": "single",
+      "question": "新中国成立初期,严重危害我国人民身体健康的五大寄生虫病中不包括()",
+      "options": [
+        {
+          "label": "A",
+          "text": "锥虫病"
+        },
+        {
+          "label": "B",
+          "text": "钩虫病"
+        },
+        {
+          "label": "C",
+          "text": "黑热病"
+        },
+        {
+          "label": "D",
+          "text": "血吸虫病"
+        },
+        {
+          "label": "E",
+          "text": "丝虫病"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "新中国成立初期五大寄生虫病为血吸虫病、疟疾、丝虫病、钩虫病和黑热病，锥虫病不在其中。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-198",
+      "type": "single",
+      "question": "蛲虫病最典型的临床表现是()",
+      "options": [
+        {
+          "label": "A",
+          "text": "肛周瘙痒"
+        },
+        {
+          "label": "B",
+          "text": "贫血"
+        },
+        {
+          "label": "C",
+          "text": "发热"
+        },
+        {
+          "label": "D",
+          "text": "咳嗽"
+        },
+        {
+          "label": "E",
+          "text": "腹痛腹泻"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "蛲虫病最典型表现为肛周及会阴部瘙痒，夜间尤甚，影响睡眠。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-199",
+      "type": "single",
+      "question": "下列吸虫中雌雄异体的是()",
+      "options": [
+        {
+          "label": "A",
+          "text": "日本血吸虫"
+        },
+        {
+          "label": "B",
+          "text": "肺吸虫"
+        },
+        {
+          "label": "C",
+          "text": "肝吸虫"
+        },
+        {
+          "label": "D",
+          "text": "斯氏狸殖吸虫"
+        },
+        {
+          "label": "E",
+          "text": "姜片吸虫"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "日本血吸虫雌雄异体，雌虫居于雄虫抱雌沟内；其他吸虫多为雌雄同体。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-200",
+      "type": "single",
+      "question": "溶组织内阿米巴典型肠内病变为()",
+      "options": [
+        {
+          "label": "A",
+          "text": "火山口样溃疡"
+        },
+        {
+          "label": "B",
+          "text": "地图样溃疡"
+        },
+        {
+          "label": "C",
+          "text": "带状溃疡"
+        },
+        {
+          "label": "D",
+          "text": "环形溃疡"
+        },
+        {
+          "label": "E",
+          "text": "烧瓶样溃疡"
+        }
+      ],
+      "answer": [
+        "E"
+      ],
+      "explanation": "溶组织内阿米巴滋养体溶解肠黏膜下层组织，形成口小底大的烧瓶样溃疡。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-201",
+      "type": "single",
+      "question": "卫氏并殖吸虫的感染阶段是()",
+      "options": [
+        {
+          "label": "A",
+          "text": "虫卵"
+        },
+        {
+          "label": "B",
+          "text": "囊蚴"
+        },
+        {
+          "label": "C",
+          "text": "毛蚴"
+        },
+        {
+          "label": "D",
+          "text": "胞蚴"
+        },
+        {
+          "label": "E",
+          "text": "尾蚴"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "卫氏并殖吸虫的感染阶段为囊蚴。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-202",
+      "type": "single",
+      "question": "疟原虫感染人体的阶段是()",
+      "options": [
+        {
+          "label": "A",
+          "text": "配子体"
+        },
+        {
+          "label": "B",
+          "text": "裂殖子"
+        },
+        {
+          "label": "C",
+          "text": "子孢子"
+        },
+        {
+          "label": "D",
+          "text": "动合子"
+        },
+        {
+          "label": "E",
+          "text": "环状体"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "疟原虫以子孢子为感染阶段，经雌按蚊叮咬进入人体。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-203",
+      "type": "single",
+      "question": "布氏姜片吸虫的中间宿主是()",
+      "options": [
+        {
+          "label": "A",
+          "text": "豆螺"
+        },
+        {
+          "label": "B",
+          "text": "川卷螺"
+        },
+        {
+          "label": "C",
+          "text": "扁卷螺"
+        },
+        {
+          "label": "D",
+          "text": "沼螺"
+        },
+        {
+          "label": "E",
+          "text": "钉螺"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "布氏姜片吸虫的中间宿主为扁卷螺。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-204",
+      "type": "single",
+      "question": "鞭虫病的治疗药物常用()",
+      "options": [
+        {
+          "label": "A",
+          "text": "氯喹"
+        },
+        {
+          "label": "B",
+          "text": "甲硝唑"
+        },
+        {
+          "label": "C",
+          "text": "吡喹酮"
+        },
+        {
+          "label": "D",
+          "text": "奎宁"
+        },
+        {
+          "label": "E",
+          "text": "阿苯达唑"
+        }
+      ],
+      "answer": [
+        "E"
+      ],
+      "explanation": "鞭虫病常用阿苯达唑或甲苯咪唑治疗。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-205",
+      "type": "single",
+      "question": "下列哪项是目前我国新出现的寄生虫病()",
+      "options": [
+        {
+          "label": "A",
+          "text": "刚地弓形虫病"
+        },
+        {
+          "label": "B",
+          "text": "似蚓蛔线虫病"
+        },
+        {
+          "label": "C",
+          "text": "微小隐孢子虫病"
+        },
+        {
+          "label": "D",
+          "text": "蓝氏贾第鞭毛虫病"
+        },
+        {
+          "label": "E",
+          "text": "猪带绦虫病"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "微小隐孢子虫病是近年我国新出现的（输入性、机会性）寄生虫病。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-206",
+      "type": "single",
+      "question": "疟原虫红细胞外期寄生的细胞是()",
+      "options": [
+        {
+          "label": "A",
+          "text": "巨噬细胞"
+        },
+        {
+          "label": "B",
+          "text": "红细胞"
+        },
+        {
+          "label": "C",
+          "text": "肝细胞"
+        },
+        {
+          "label": "D",
+          "text": "血管内皮细胞"
+        },
+        {
+          "label": "E",
+          "text": "淋巴细胞"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "红细胞外期指子孢子侵入肝细胞后的发育阶段。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-207",
+      "type": "single",
+      "question": "日本血吸虫虫卵主要沉积在()",
+      "options": [
+        {
+          "label": "A",
+          "text": "肝与结肠壁"
+        },
+        {
+          "label": "B",
+          "text": "肺"
+        },
+        {
+          "label": "C",
+          "text": "脾"
+        },
+        {
+          "label": "D",
+          "text": "脑"
+        },
+        {
+          "label": "E",
+          "text": "肾"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "日本血吸虫虫卵主要沉积于肝和结肠壁，故病变以肝、结肠为主。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-208",
+      "type": "single",
+      "question": "医学原虫属于()",
+      "options": [
+        {
+          "label": "A",
+          "text": "多细胞蠕虫"
+        },
+        {
+          "label": "B",
+          "text": "真菌"
+        },
+        {
+          "label": "C",
+          "text": "单细胞真核生物"
+        },
+        {
+          "label": "D",
+          "text": "细菌"
+        },
+        {
+          "label": "E",
+          "text": "节肢动物"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "医学原虫为单细胞真核生物。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-209",
+      "type": "single",
+      "question": "弓形虫病最常用的实验室诊断方法是()",
+      "options": [
+        {
+          "label": "A",
+          "text": "厚血膜涂片"
+        },
+        {
+          "label": "B",
+          "text": "骨髓穿刺"
+        },
+        {
+          "label": "C",
+          "text": "粪便查卵囊"
+        },
+        {
+          "label": "D",
+          "text": "动物接种"
+        },
+        {
+          "label": "E",
+          "text": "血清学试验检测特异性抗体"
+        }
+      ],
+      "answer": [
+        "E"
+      ],
+      "explanation": "弓形虫病最常用血清学试验检测特异性IgM、IgG抗体。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-210",
+      "type": "single",
+      "question": "蛔虫的感染阶段是()",
+      "options": [
+        {
+          "label": "A",
+          "text": "幼虫"
+        },
+        {
+          "label": "B",
+          "text": "感染性虫卵"
+        },
+        {
+          "label": "C",
+          "text": "囊包蚴"
+        },
+        {
+          "label": "D",
+          "text": "成虫"
+        },
+        {
+          "label": "E",
+          "text": "丝状蚴"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "explanation": "蛔虫的感染阶段为感染性虫卵。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-211",
+      "type": "single",
+      "question": "确诊疟疾最常用的方法是()",
+      "options": [
+        {
+          "label": "A",
+          "text": "骨髓涂片镜检"
+        },
+        {
+          "label": "B",
+          "text": "环卵沉淀试验"
+        },
+        {
+          "label": "C",
+          "text": "血涂片镜检"
+        },
+        {
+          "label": "D",
+          "text": "血清醛凝试验"
+        },
+        {
+          "label": "E",
+          "text": "Western-blot"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "确诊疟疾最常用血涂片（厚、薄血膜）镜检红内期虫体。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-212",
+      "type": "single",
+      "question": "溶组织内阿米巴的传播期是()",
+      "options": [
+        {
+          "label": "A",
+          "text": "四核包囊"
+        },
+        {
+          "label": "B",
+          "text": "两核包囊"
+        },
+        {
+          "label": "C",
+          "text": "囊前期"
+        },
+        {
+          "label": "D",
+          "text": "囊后滋养体"
+        },
+        {
+          "label": "E",
+          "text": "滋养体"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "溶组织内阿米巴的传播阶段为四核包囊。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-213",
+      "type": "single",
+      "question": "诊断丝虫病常用采血时间为()",
+      "options": [
+        {
+          "label": "A",
+          "text": "夜间(晚 9 点~次晨 2 点)"
+        },
+        {
+          "label": "B",
+          "text": "午后"
+        },
+        {
+          "label": "C",
+          "text": "白天"
+        },
+        {
+          "label": "D",
+          "text": "清晨空腹"
+        },
+        {
+          "label": "E",
+          "text": "随时"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "explanation": "因微丝蚴具有夜现周期性，采血宜在夜间9时至次晨2时。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-214",
+      "type": "single",
+      "question": "布氏姜片吸虫引起的病变主要累及()",
+      "options": [
+        {
+          "label": "A",
+          "text": "直肠黏膜"
+        },
+        {
+          "label": "B",
+          "text": "结肠黏膜"
+        },
+        {
+          "label": "C",
+          "text": "十二指肠"
+        },
+        {
+          "label": "D",
+          "text": "胆道系统"
+        },
+        {
+          "label": "E",
+          "text": "胰腺"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "布氏姜片吸虫吸附于十二指肠及空肠上段黏膜，引起局部炎症和溃疡。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-215",
+      "type": "single",
+      "question": "卫氏并殖吸虫病皮下结节型最常见的部位是()",
+      "options": [
+        {
+          "label": "A",
+          "text": "头皮"
+        },
+        {
+          "label": "B",
+          "text": "手掌、足底"
+        },
+        {
+          "label": "C",
+          "text": "腹壁、胸壁皮下"
+        },
+        {
+          "label": "D",
+          "text": "颈前"
+        },
+        {
+          "label": "E",
+          "text": "肛周"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "卫氏并殖吸虫皮下结节型多见于腹壁、胸壁皮下，结节可移动。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-216",
+      "type": "single",
+      "question": "关于绦虫下列不正确的是()",
+      "options": [
+        {
+          "label": "A",
+          "text": "虫体背腹扁平"
+        },
+        {
+          "label": "B",
+          "text": "左右对称,大多分节"
+        },
+        {
+          "label": "C",
+          "text": "链体是虫体最显著的部分"
+        },
+        {
+          "label": "D",
+          "text": "生活史中只需要一个中间宿主"
+        },
+        {
+          "label": "E",
+          "text": "链体的成熟节片中各有雌、雄生殖器官一套"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "绦虫生活史需1~2个中间宿主，个别种类可无中间宿主（如微小膜壳绦虫），故“只需一个中间宿主”不正确。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-217",
+      "type": "single",
+      "question": "鞭虫病的诊断主要依靠()",
+      "options": [
+        {
+          "label": "A",
+          "text": "肛周拭子"
+        },
+        {
+          "label": "B",
+          "text": "影像学检查"
+        },
+        {
+          "label": "C",
+          "text": "粪便查虫卵"
+        },
+        {
+          "label": "D",
+          "text": "免疫学方法"
+        },
+        {
+          "label": "E",
+          "text": "血涂片"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "鞭虫病诊断主要靠粪便查虫卵（粪便涂片或饱和盐水浮聚法）。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-218",
+      "type": "single",
+      "question": "链状带绦虫卵的形态特征是()",
+      "options": [
+        {
+          "label": "A",
+          "text": "桶形、两端有透明栓"
+        },
+        {
+          "label": "B",
+          "text": "椭圆形、内含多个卵细胞"
+        },
+        {
+          "label": "C",
+          "text": "卵壳厚、表面凹凸"
+        },
+        {
+          "label": "D",
+          "text": "胚膜厚、具放射状条纹,内含六钩蚴"
+        },
+        {
+          "label": "E",
+          "text": "有卵盖和肩峰"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "链状带绦虫卵胚膜厚、具放射状条纹，内含六钩蚴。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-219",
+      "type": "single",
+      "question": "下列对溶组织内阿米巴病传播的描述属于错误的是()",
+      "options": [
+        {
+          "label": "A",
+          "text": "蝇及蟑螂等昆虫也能起一定的传播作用"
+        },
+        {
+          "label": "B",
+          "text": "4核包囊通过粪-口途径传播"
+        },
+        {
+          "label": "C",
+          "text": "携带阿米巴滋养体的病人和带虫者为传染源"
+        },
+        {
+          "label": "D",
+          "text": "4核包囊随宿主粪便排出污染环境"
+        },
+        {
+          "label": "E",
+          "text": "人体对溶组织内阿米巴均易感"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "explanation": "溶组织内阿米巴的传染源是粪便中排出包囊的患者和带虫者；滋养体在外界很快死亡，不能传播，故C错误。",
+      "chapter": ""
+    },
+    {
+      "id": "jsc-220",
+      "type": "single",
+      "question": "下列不属于昆虫纲形态特征的是()",
+      "options": [
+        {
+          "label": "A",
+          "text": "通常具有两对翅"
+        },
+        {
+          "label": "B",
+          "text": "具有复眼"
+        },
+        {
+          "label": "C",
+          "text": "具有三对足"
+        },
+        {
+          "label": "D",
+          "text": "具有四对足"
+        },
+        {
+          "label": "E",
+          "text": "身体分为头、胸、腹三部分"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "explanation": "昆虫纲成虫有三对足、一般具两对翅、复眼及头胸腹三部分；四对足是蛛形纲（蜱、螨）的特征。",
+      "chapter": ""
+    }
+  ]
+}
