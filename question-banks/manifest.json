@@ -1,6 +1,6 @@
 {
   "app": "tiku-public",
-  "generatedAt": 1795840476680,
+  "generatedAt": 1796558470953,
   "folders": [
     {
       "name": "病理生理学",
@@ -14,6 +14,11 @@
           "name": "病生选择题（后半）",
           "file": "question-banks/病理生理学/病生选择题（后半）.json",
           "count": 207
+        },
+        {
+          "name": "缺血再灌注损伤",
+          "file": "question-banks/病理生理学/缺血再灌注损伤.json",
+          "count": 34
         }
       ]
     },
