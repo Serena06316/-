@@ -1,7 +1,27 @@
 {
   "app": "tiku-public",
-  "generatedAt": 1796819567242,
+  "generatedAt": 1796820114901,
   "folders": [
+    {
+      "name": "医学微生物学",
+      "sets": [
+        {
+          "name": "选择题1",
+          "file": "question-banks/医学微生物学/选择题1.json",
+          "count": 100
+        },
+        {
+          "name": "选择题2",
+          "file": "question-banks/医学微生物学/选择题2.json",
+          "count": 100
+        },
+        {
+          "name": "选择题3",
+          "file": "question-banks/医学微生物学/选择题3.json",
+          "count": 100
+        }
+      ]
+    },
     {
       "name": "病理生理学",
       "sets": [
