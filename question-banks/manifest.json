@@ -1,6 +1,6 @@
 {
   "app": "tiku-public",
-  "generatedAt": 1797076037014,
+  "generatedAt": 1797076166467,
   "folders": [
     {
       "name": "人体寄生虫学",
@@ -29,6 +29,16 @@
           "name": "选择题3",
           "file": "question-banks/医学微生物学/选择题3.json",
           "count": 100
+        }
+      ]
+    },
+    {
+      "name": "病理学",
+      "sets": [
+        {
+          "name": "病理学选择题",
+          "file": "question-banks/病理学/病理学选择题.json",
+          "count": 380
         }
       ]
     },
