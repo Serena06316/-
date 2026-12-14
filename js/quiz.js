@@ -286,6 +286,21 @@
             return n;
           }
 
+          /* 把目标节点滚动到视口顶部（避开吸顶的应用头部）。
+             仅用于跨页切换（进入结果页、从结果页回看某题）；
+             日常翻题一律保持用户原来的位置，不调用它 */
+          function scrollIntoTop(node) {
+            if (!node || !node.isConnected) return;
+            var header = document.querySelector('.app-header');
+            var offset = (header ? Math.max(0, header.getBoundingClientRect().bottom) : 0) + 8;
+            var y = Math.max(0, node.getBoundingClientRect().top + window.scrollY - offset);
+            var maxS = Math.max(0, document.documentElement.scrollHeight - window.innerHeight);
+            y = Math.min(y, maxS); /* 页面不足一屏时钳到 0，等于不动 */
+            if (Math.abs(y - window.scrollY) < 1) return; /* 已在目标位置，不动 */
+            try { window.scrollTo({ top: y, behavior: 'auto' }); }
+            catch (e) { window.scrollTo(0, y); }
+          }
+
           function selectLabel(label) {
             var q = currentQ();
             if (!q) return;
@@ -386,14 +401,14 @@
             }
           }
 
-          function goto(i, scroll) {
+          function goto(i, toTop) {
             var len = sess.questionIds.length;
             sess.currentIndex = Math.max(0, Math.min(len - 1, i));
             var q = currentQ();
             var entry = q ? sess.answers[q.id] : null;
             state.sel = entry && entry.submitted ? entry.selected.slice() : [];
             save();
-            render(scroll !== false);
+            render(toTop === true); /* 翻题默认停在原位置，不跳顶端 */
           }
           function next() {
             if (sess.currentIndex < sess.questionIds.length - 1) goto(sess.currentIndex + 1);
@@ -426,7 +441,7 @@
           function finishNow() {
             sess.done = true;
             sess.finishedAt = Date.now();
-            save().then(function () { renderSummary(); });
+            save().then(function () { renderSummary(true); });
           }
 
           /* ---------- 渲染当前题 ---------- */
@@ -582,14 +597,27 @@
                 T.icon('chevronDown')),
               T.el('div', { class: 'anscard-body' }, legend, grid));
 
+            /* 先记住用户当前的位置，再换内容 */
+            var keepY = window.scrollY || window.pageYOffset || 0;
             root.replaceChildren(top, progress, modeBar, card, anscard);
-            if (scroll !== false) {
-              try { window.scrollTo({ top: 0, behavior: 'auto' }); } catch (e) { window.scrollTo(0, 0); }
+            if (scroll === true) {
+              /* 从结果页回看错题/返回练习等跨页进入：落到题目顶部 */
+              scrollIntoTop(card);
+            } else {
+              /* 翻题、作答、收藏、重做等一律原地不动：
+                 渲染后强制还原到原来的位置（覆盖浏览器滚动锚定的干扰）；
+                 只有新题比原内容短、原位置已超出页面时才钳到底部 */
+              var maxS = Math.max(0, document.documentElement.scrollHeight - window.innerHeight);
+              var y = Math.min(keepY, maxS);
+              if (Math.abs(y - window.scrollY) >= 1) {
+                try { window.scrollTo({ top: y, behavior: 'auto' }); }
+                catch (e) { window.scrollTo(0, y); }
+              }
             }
           }
 
           /* ---------- 渲染结果页 ---------- */
-          function renderSummary() {
+          function renderSummary(scroll) {
             var total = sess.questionIds.length;
             var entries = [];
             for (var k in sess.answers) {
@@ -657,6 +685,8 @@
               T.el('button', { class: 'btn btn-ghost', onClick: function () { T.go(sess.originRoute || '#/'); } }, '退出并返回'));
 
             root.replaceChildren(top, stats, wrongListNode, actions);
+            /* 从答题过程进入结果页时，同样落到统计区顶部，不留在页面底部 */
+            if (scroll) scrollIntoTop(stats);
           }
 
           function statCard(label, value, cls) {
