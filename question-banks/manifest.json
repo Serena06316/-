@@ -1,6 +1,6 @@
 {
   "app": "tiku-public",
-  "generatedAt": 1797076206077,
+  "generatedAt": 1797590054455,
   "folders": [
     {
       "name": "人体寄生虫学",
@@ -45,6 +45,11 @@
     {
       "name": "病理生理学",
       "sets": [
+        {
+          "name": "应激",
+          "file": "question-banks/病理生理学/应激.json",
+          "count": 40
+        },
         {
           "name": "病生选择题（前半）",
           "file": "question-banks/病理生理学/病生选择题（前半）.json",
